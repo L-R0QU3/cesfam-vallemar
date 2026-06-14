@@ -1,0 +1,1718 @@
+[2026-06-02 16:48:32] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-02 16:51:57] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-02 17:00:44] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-02 17:00:44] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-02 17:00:44] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-02 17:00:44] [32minfo[39m: 🌍 Entorno: development
+[2026-06-02 17:00:48] [32minfo[39m: [0mGET /api/health [32m200[0m 57.501 ms - 108[0m
+[2026-06-02 17:00:48] [32minfo[39m: [0mGET /favicon.ico [33m404[0m 0.363 ms - 66[0m
+[2026-06-02 17:00:56] [32minfo[39m: [0mGET / [33m404[0m 0.276 ms - 55[0m
+[2026-06-02 17:02:47] [32minfo[39m: [0mGET /api/programas [32m200[0m 103.242 ms - 3487[0m
+[2026-06-02 17:02:52] [32minfo[39m: [0mGET /api/programas [32m200[0m 1.058 ms - 3487[0m
+[2026-06-02 17:03:53] [32minfo[39m: [0mGET /api/programas [32m200[0m 25.860 ms - 3487[0m
+[2026-06-02 18:28:00] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-02 18:28:00] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-02 18:28:00] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-02 18:28:00] [32minfo[39m: 🌍 Entorno: development
+[2026-06-02 18:28:23] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 18.751 ms - -[0m
+[2026-06-02 18:28:23] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 29.131 ms - -[0m
+[2026-06-02 18:30:34] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 25.886 ms - -[0m
+[2026-06-02 18:30:34] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.127 ms - -[0m
+[2026-06-02 18:30:35] [32minfo[39m: [0mGET /api/postas [32m200[0m 7.753 ms - -[0m
+[2026-06-02 18:30:35] [32minfo[39m: [0mGET /api/postas [32m200[0m 26.104 ms - -[0m
+[2026-06-02 18:30:40] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.797 ms - -[0m
+[2026-06-02 18:30:40] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.950 ms - -[0m
+[2026-06-02 18:30:56] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.949 ms - -[0m
+[2026-06-02 18:30:56] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.934 ms - -[0m
+[2026-06-02 18:43:10] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-02 18:43:10] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-02 18:43:10] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-02 18:43:10] [32minfo[39m: 🌍 Entorno: development
+[2026-06-02 18:43:38] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 7.658 ms - -[0m
+[2026-06-02 18:43:38] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 29.520 ms - -[0m
+[2026-06-02 18:43:39] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.192 ms - -[0m
+[2026-06-02 18:43:39] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.487 ms - -[0m
+[2026-06-02 18:43:40] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.204 ms - -[0m
+[2026-06-02 18:43:40] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.853 ms - -[0m
+[2026-06-02 18:43:57] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-02 18:43:57] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-02 18:43:57] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-02 18:43:57] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 17:09:31] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 17:09:31] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 17:09:31] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 17:09:31] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 17:09:35] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 25.807 ms - -[0m
+[2026-06-03 17:16:59] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 36.013 ms - -[0m
+[2026-06-03 17:16:59] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.264 ms - -[0m
+[2026-06-03 17:19:06] [32minfo[39m: [0mGET /api/programas?categoria=infantil&activo=true [32m200[0m 85.422 ms - 917[0m
+[2026-06-03 17:19:08] [32minfo[39m: [0mGET /api/programas?categoria=mujer&activo=true [32m200[0m 0.943 ms - 849[0m
+[2026-06-03 17:19:11] [32minfo[39m: [0mGET /api/programas?categoria=cardiovascular&activo=true [32m200[0m 1.053 ms - 979[0m
+[2026-06-03 17:19:14] [32minfo[39m: [0mGET /api/programas?categoria=salud_mental&activo=true [32m200[0m 0.996 ms - 847[0m
+[2026-06-03 17:19:15] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.948 ms - -[0m
+[2026-06-03 17:19:19] [32minfo[39m: [0mGET /api/postas [36m304[0m 59.339 ms - -[0m
+[2026-06-03 17:19:19] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.002 ms - -[0m
+[2026-06-03 17:19:41] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.837 ms - -[0m
+[2026-06-03 17:19:41] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.365 ms - -[0m
+[2026-06-03 17:29:05] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 24.097 ms - -[0m
+[2026-06-03 17:29:05] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.691 ms - -[0m
+[2026-06-03 17:42:35] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 17:42:35] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 17:42:35] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 17:42:35] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 17:42:42] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 17:42:42] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 17:42:42] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 17:42:42] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 17:42:46] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 6.206 ms - -[0m
+[2026-06-03 17:42:46] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.100 ms - -[0m
+[2026-06-03 17:43:19] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 25.931 ms - -[0m
+[2026-06-03 17:43:19] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.882 ms - -[0m
+[2026-06-03 17:43:21] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.739 ms - -[0m
+[2026-06-03 17:43:21] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 119.345 ms - -[0m
+[2026-06-03 17:44:24] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 17:44:24] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 17:44:24] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 17:44:24] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 17:44:26] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 5.704 ms - -[0m
+[2026-06-03 17:57:50] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 17:57:50] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 17:57:50] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 17:57:50] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 17:57:57] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 6.740 ms - -[0m
+[2026-06-03 17:57:57] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.095 ms - -[0m
+[2026-06-03 18:21:21] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 18:30:08] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 18:30:15] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 18:30:55] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 18:36:10] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 18:39:40] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:39:40] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:39:40] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:39:40] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:40:13] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:40:13] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:40:13] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:40:13] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:40:22] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 5.396 ms - -[0m
+[2026-06-03 18:40:22] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 25.888 ms - -[0m
+[2026-06-03 18:41:07] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:41:07] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:41:07] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:41:07] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:41:46] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:41:46] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:41:46] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:41:46] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:41:50] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 5.225 ms - -[0m
+[2026-06-03 18:45:03] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 26.009 ms - -[0m
+[2026-06-03 18:45:03] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.264 ms - -[0m
+[2026-06-03 18:45:11] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.917 ms - -[0m
+[2026-06-03 18:45:11] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 27.110 ms - -[0m
+[2026-06-03 18:45:29] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:45:29] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:45:29] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:45:29] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:45:39] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 5.127 ms - -[0m
+[2026-06-03 18:45:39] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.306 ms - -[0m
+[2026-06-03 18:45:40] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.828 ms - -[0m
+[2026-06-03 18:45:41] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 25.198 ms - -[0m
+[2026-06-03 18:45:44] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.098 ms - -[0m
+[2026-06-03 18:45:44] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.415 ms - -[0m
+[2026-06-03 18:45:45] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.102 ms - -[0m
+[2026-06-03 18:45:45] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.402 ms - -[0m
+[2026-06-03 18:46:34] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:46:34] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:46:34] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:46:34] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:46:39] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 6.019 ms - -[0m
+[2026-06-03 18:46:39] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.033 ms - -[0m
+[2026-06-03 18:50:05] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:50:05] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:50:05] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:50:05] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:50:31] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:50:31] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:50:31] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:50:31] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:52:04] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 40.650 ms - -[0m
+[2026-06-03 18:52:04] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.644 ms - -[0m
+[2026-06-03 18:52:30] [32minfo[39m: [0mGET /api/programas [32m200[0m 0.939 ms - -[0m
+[2026-06-03 18:52:30] [32minfo[39m: [0mGET /favicon.ico [33m404[0m 0.267 ms - 66[0m
+[2026-06-03 18:54:38] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:54:38] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:54:38] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:54:38] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:54:41] [32minfo[39m: [0mGET /api/programas [36m304[0m 4.613 ms - -[0m
+[2026-06-03 18:54:42] [32minfo[39m: [0mGET /favicon.ico [33m404[0m 0.486 ms - 66[0m
+[2026-06-03 18:58:37] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:58:37] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:58:37] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:58:37] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:58:43] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:58:43] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:58:43] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:58:43] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:59:00] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 18:59:00] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 18:59:00] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 18:59:00] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 18:59:23] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 7.824 ms - -[0m
+[2026-06-03 18:59:23] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 31.096 ms - -[0m
+[2026-06-03 19:01:02] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 19:01:02] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 19:01:02] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 19:01:02] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 19:01:06] [32minfo[39m: [0mGET /api/programas [36m304[0m 4.571 ms - -[0m
+[2026-06-03 19:01:06] [32minfo[39m: [0mGET /favicon.ico [33m404[0m 0.350 ms - 66[0m
+[2026-06-03 19:03:39] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 19:03:39] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 19:03:39] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 19:03:39] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 19:04:11] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 19:04:11] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 19:04:11] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 19:04:11] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 19:04:20] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 7.153 ms - -[0m
+[2026-06-03 19:04:20] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 31.959 ms - -[0m
+[2026-06-03 19:04:25] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.794 ms - -[0m
+[2026-06-03 19:04:25] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.515 ms - -[0m
+[2026-06-03 19:10:39] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 19:10:39] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 19:10:39] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 19:10:39] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 19:11:27] [32minfo[39m: [0mGET /api/programas [32m200[0m 26.570 ms - 1759[0m
+[2026-06-03 19:27:25] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 19:27:25] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 19:27:25] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 19:27:25] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 19:27:31] [32minfo[39m: [0mGET /api/programas [32m200[0m 4.226 ms - 1759[0m
+[2026-06-03 19:29:38] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 19:29:38] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 19:29:38] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 19:29:38] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 19:29:46] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 19:29:46] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 19:29:46] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 19:29:46] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 19:29:47] [32minfo[39m: [0mGET /api/programas [32m200[0m 4.443 ms - 1757[0m
+[2026-06-03 19:33:08] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 19:33:08] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 19:33:08] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 19:33:08] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 19:33:16] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 19:33:16] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 19:33:16] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 19:33:16] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 19:33:42] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 19:33:42] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 19:33:42] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 19:33:42] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 19:33:44] [32minfo[39m: [0mGET /api/programas [32m200[0m 4.783 ms - 1757[0m
+[2026-06-03 19:34:48] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 29.508 ms - -[0m
+[2026-06-03 19:34:48] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.101 ms - -[0m
+[2026-06-03 20:16:10] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 20:16:10] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 20:16:10] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 20:16:10] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 20:41:14] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 20:41:14] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 20:41:14] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 20:41:14] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 20:41:37] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 43.919 ms - -[0m
+[2026-06-03 20:41:37] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 33.795 ms - -[0m
+[2026-06-03 21:17:10] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 21:17:10] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 21:17:10] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 21:17:10] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 21:21:03] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 21:21:03] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 21:21:03] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 21:21:03] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 21:22:04] [31merror[39m: 401 - Credenciales inválidas
+[2026-06-03 21:22:04] [32minfo[39m: [0mPOST /api/auth/login [33m401[0m 33.553 ms - 177[0m
+[2026-06-03 21:22:11] [31merror[39m: 401 - Credenciales inválidas
+[2026-06-03 21:22:11] [32minfo[39m: [0mPOST /api/auth/login [33m401[0m 1.626 ms - 177[0m
+[2026-06-03 21:41:06] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-03 21:44:23] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-03 22:46:18] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-03 22:49:42] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-03 22:49:48] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-03 22:54:08] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 22:54:08] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 22:54:08] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 22:54:08] [32minfo[39m: 🌍 Entorno: development
+[2026-06-03 23:46:18] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-03 23:46:18] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-03 23:46:18] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-03 23:46:18] [32minfo[39m: 🌍 Entorno: development
+[2026-06-04 02:15:15] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-04 02:15:15] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-04 02:15:15] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-04 02:15:15] [32minfo[39m: 🌍 Entorno: development
+[2026-06-04 02:15:38] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 103.075 ms - 405[0m
+[2026-06-04 02:18:38] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 36.573 ms - -[0m
+[2026-06-04 02:18:38] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.310 ms - -[0m
+[2026-06-04 02:19:15] [32minfo[39m: [0mGET /api/programas?categoria=infantil&activo=true [32m200[0m 32.186 ms - -[0m
+[2026-06-04 02:19:16] [32minfo[39m: [0mGET /api/programas?categoria=mujer&activo=true [32m200[0m 1.098 ms - -[0m
+[2026-06-04 02:19:19] [32minfo[39m: [0mGET /api/programas?categoria=cardiovascular&activo=true [32m200[0m 1.001 ms - -[0m
+[2026-06-04 02:19:19] [32minfo[39m: [0mGET /api/programas?categoria=salud_mental&activo=true [32m200[0m 0.835 ms - -[0m
+[2026-06-04 02:19:20] [32minfo[39m: [0mGET /api/programas?categoria=infantil&activo=true [36m304[0m 0.925 ms - -[0m
+[2026-06-04 02:19:21] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.056 ms - -[0m
+[2026-06-04 02:19:47] [32minfo[39m: [0mGET /api/postas [32m200[0m 4.372 ms - -[0m
+[2026-06-04 02:19:47] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.788 ms - -[0m
+[2026-06-04 02:19:49] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.024 ms - -[0m
+[2026-06-04 02:19:49] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.875 ms - -[0m
+[2026-06-04 02:19:50] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.874 ms - -[0m
+[2026-06-04 02:19:50] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.770 ms - -[0m
+[2026-06-04 02:19:53] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.813 ms - -[0m
+[2026-06-04 02:19:53] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.698 ms - -[0m
+[2026-06-04 02:20:53] [32minfo[39m: [0mGET /api/postas [36m304[0m 24.598 ms - -[0m
+[2026-06-04 02:20:53] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.698 ms - -[0m
+[2026-06-04 02:20:53] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.589 ms - -[0m
+[2026-06-04 02:20:53] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.784 ms - -[0m
+[2026-06-04 02:20:54] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.980 ms - -[0m
+[2026-06-04 02:20:54] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.843 ms - -[0m
+[2026-06-04 02:22:10] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-04 02:23:39] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 30.805 ms - -[0m
+[2026-06-04 02:23:39] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.168 ms - -[0m
+[2026-06-04 02:30:15] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-04 02:30:15] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-04 02:30:15] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-04 02:30:15] [32minfo[39m: 🌍 Entorno: development
+[2026-06-04 19:59:26] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-04 19:59:26] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-04 19:59:26] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-04 19:59:26] [32minfo[39m: 🌍 Entorno: development
+[2026-06-04 19:59:40] [32minfo[39m: [0mGET /api/health [32m200[0m 1.871 ms - 108[0m
+[2026-06-04 20:01:16] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-04 20:01:32] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 129.606 ms - 405[0m
+[2026-06-04 21:45:33] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 221.956 ms - 405[0m
+[2026-06-04 22:25:00] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 43.139 ms - -[0m
+[2026-06-04 22:25:00] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 37.363 ms - -[0m
+[2026-06-04 22:25:06] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 70.076 ms - 405[0m
+[2026-06-04 22:25:06] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.207 ms - -[0m
+[2026-06-04 22:25:06] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 3.794 ms - -[0m
+[2026-06-04 22:25:06] [32minfo[39m: [0mGET /api/postas [32m200[0m 6.435 ms - -[0m
+[2026-06-04 22:25:06] [32minfo[39m: [0mGET /api/postas [32m200[0m 4.165 ms - -[0m
+[2026-06-04 22:25:06] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 44.260 ms - 70[0m
+[2026-06-04 22:25:06] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 46.412 ms - 70[0m
+[2026-06-04 22:25:08] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.089 ms - 71[0m
+[2026-06-04 22:25:08] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.212 ms - 71[0m
+[2026-06-04 22:25:09] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.948 ms - -[0m
+[2026-06-04 22:25:09] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.881 ms - -[0m
+[2026-06-04 22:25:10] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.929 ms - -[0m
+[2026-06-04 22:25:10] [32minfo[39m: [0mGET /api/postas [32m200[0m 2.321 ms - -[0m
+[2026-06-04 22:25:11] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.920 ms - -[0m
+[2026-06-04 22:25:11] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.423 ms - -[0m
+[2026-06-04 22:25:18] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.662 ms - -[0m
+[2026-06-04 22:25:18] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.640 ms - -[0m
+[2026-06-04 22:25:18] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.122 ms - -[0m
+[2026-06-04 22:25:18] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.001 ms - 71[0m
+[2026-06-04 22:25:18] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.061 ms - -[0m
+[2026-06-04 22:25:19] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.576 ms - -[0m
+[2026-06-04 22:25:19] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.794 ms - -[0m
+[2026-06-04 22:25:19] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.712 ms - -[0m
+[2026-06-04 22:25:19] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 3.207 ms - -[0m
+[2026-06-04 22:25:19] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 3.511 ms - 70[0m
+[2026-06-04 22:28:09] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 37.615 ms - 70[0m
+[2026-06-04 22:28:09] [32minfo[39m: [0mGET /api/postas [32m200[0m 38.948 ms - -[0m
+[2026-06-04 22:28:09] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 38.375 ms - -[0m
+[2026-06-04 22:28:09] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 40.259 ms - -[0m
+[2026-06-04 22:28:09] [32minfo[39m: [0mGET /api/postas [36m304[0m 41.634 ms - -[0m
+[2026-06-04 22:28:09] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 144.495 ms - -[0m
+[2026-06-04 22:28:14] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.806 ms - 71[0m
+[2026-06-04 22:28:14] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.671 ms - -[0m
+[2026-06-04 22:28:15] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.359 ms - -[0m
+[2026-06-04 22:28:15] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.483 ms - -[0m
+[2026-06-04 22:28:16] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.646 ms - -[0m
+[2026-06-04 22:28:16] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.270 ms - -[0m
+[2026-06-04 22:28:17] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.813 ms - -[0m
+[2026-06-04 22:28:17] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.809 ms - -[0m
+[2026-06-04 22:28:17] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.919 ms - -[0m
+[2026-06-04 22:28:17] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.302 ms - -[0m
+[2026-06-04 22:28:17] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.932 ms - -[0m
+[2026-06-04 22:28:17] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.009 ms - -[0m
+[2026-06-04 22:28:18] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.714 ms - -[0m
+[2026-06-04 22:28:18] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.857 ms - -[0m
+[2026-06-04 22:28:18] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.289 ms - -[0m
+[2026-06-04 22:28:18] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 3.019 ms - 70[0m
+[2026-06-04 22:28:18] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 2.695 ms - -[0m
+[2026-06-04 22:28:18] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 3.732 ms - -[0m
+[2026-06-04 22:29:58] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 24.618 ms - -[0m
+[2026-06-04 22:29:58] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.954 ms - -[0m
+[2026-06-04 22:29:58] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.756 ms - -[0m
+[2026-06-04 22:29:58] [32minfo[39m: [0mGET /api/horarios [36m304[0m 24.068 ms - -[0m
+[2026-06-04 22:30:07] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.932 ms - -[0m
+[2026-06-04 22:30:07] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.641 ms - -[0m
+[2026-06-04 22:30:20] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.733 ms - -[0m
+[2026-06-04 22:30:20] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.895 ms - -[0m
+[2026-06-04 22:30:20] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.621 ms - -[0m
+[2026-06-04 22:30:20] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.936 ms - -[0m
+[2026-06-04 22:30:21] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.737 ms - -[0m
+[2026-06-04 22:30:21] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.707 ms - -[0m
+[2026-06-04 22:30:25] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.034 ms - -[0m
+[2026-06-04 22:30:25] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.261 ms - -[0m
+[2026-06-04 22:30:26] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.566 ms - -[0m
+[2026-06-04 22:30:26] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.966 ms - -[0m
+[2026-06-04 22:30:26] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.444 ms - -[0m
+[2026-06-04 22:30:26] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.899 ms - -[0m
+[2026-06-04 22:30:27] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.580 ms - -[0m
+[2026-06-04 22:30:27] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.520 ms - -[0m
+[2026-06-04 22:30:42] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.706 ms - -[0m
+[2026-06-04 22:30:42] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.622 ms - -[0m
+[2026-06-04 22:30:43] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.685 ms - -[0m
+[2026-06-04 22:30:43] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.762 ms - -[0m
+[2026-06-04 22:31:24] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 34.219 ms - 302[0m
+[2026-06-04 22:31:24] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.358 ms - -[0m
+[2026-06-04 22:31:37] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 1.336 ms - 304[0m
+[2026-06-04 22:31:37] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.757 ms - 351[0m
+[2026-06-04 22:31:40] [32minfo[39m: [0mDELETE /api/noticias/8493ead1-22cf-4ebe-be63-2a7808033ec7 [32m200[0m 1.556 ms - 46[0m
+[2026-06-04 22:31:40] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.752 ms - 71[0m
+[2026-06-04 22:31:54] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.389 ms - -[0m
+[2026-06-04 22:31:54] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.569 ms - -[0m
+[2026-06-04 22:32:03] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.771 ms - -[0m
+[2026-06-04 22:32:03] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.662 ms - -[0m
+[2026-06-04 22:32:07] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.720 ms - -[0m
+[2026-06-04 22:32:07] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.652 ms - -[0m
+[2026-06-04 22:34:22] [32minfo[39m: [0mGET /api/horarios [32m200[0m 24.947 ms - -[0m
+[2026-06-04 22:34:22] [32minfo[39m: [0mGET /api/horarios [32m200[0m 24.124 ms - -[0m
+[2026-06-04 22:34:23] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.796 ms - -[0m
+[2026-06-04 22:34:23] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.586 ms - -[0m
+[2026-06-04 22:35:26] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-04 22:35:26] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-04 22:35:26] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-04 22:35:26] [32minfo[39m: 🌍 Entorno: development
+[2026-06-04 22:35:50] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-04 22:35:50] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-04 22:35:50] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-04 22:35:50] [32minfo[39m: 🌍 Entorno: development
+[2026-06-04 22:35:56] [32minfo[39m: [0mGET /api/horarios [36m304[0m 4.385 ms - -[0m
+[2026-06-04 22:35:56] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.033 ms - -[0m
+[2026-06-04 22:35:56] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 4.162 ms - 71[0m
+[2026-06-04 22:35:56] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 26.526 ms - -[0m
+[2026-06-04 22:35:57] [32minfo[39m: [0mGET /api/horarios [36m304[0m 3.022 ms - -[0m
+[2026-06-04 22:35:57] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.749 ms - -[0m
+[2026-06-04 22:38:16] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 27.327 ms - -[0m
+[2026-06-04 22:38:16] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.048 ms - -[0m
+[2026-06-04 22:38:20] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 2.081 ms - -[0m
+[2026-06-04 22:38:20] [32minfo[39m: [0mGET /api/postas [36m304[0m 3.027 ms - -[0m
+[2026-06-04 22:38:20] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 28.151 ms - -[0m
+[2026-06-04 22:38:20] [32minfo[39m: [0mGET /api/postas [32m200[0m 28.515 ms - -[0m
+[2026-06-04 22:38:20] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 29.718 ms - -[0m
+[2026-06-04 22:38:20] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 30.909 ms - 70[0m
+[2026-06-04 22:38:21] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.831 ms - -[0m
+[2026-06-04 22:38:21] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.802 ms - -[0m
+[2026-06-04 22:38:21] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.471 ms - -[0m
+[2026-06-04 22:38:21] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.900 ms - -[0m
+[2026-06-04 22:38:22] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.603 ms - -[0m
+[2026-06-04 22:38:22] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.630 ms - -[0m
+[2026-06-04 22:38:23] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.844 ms - -[0m
+[2026-06-04 22:38:23] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.935 ms - 71[0m
+[2026-06-04 22:38:23] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.497 ms - -[0m
+[2026-06-04 22:38:23] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.882 ms - -[0m
+[2026-06-04 22:38:23] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.524 ms - -[0m
+[2026-06-04 22:38:23] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.905 ms - -[0m
+[2026-06-04 22:38:27] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.108 ms - -[0m
+[2026-06-04 22:38:27] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.232 ms - -[0m
+[2026-06-04 22:38:27] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.091 ms - -[0m
+[2026-06-04 22:38:27] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 6.213 ms - -[0m
+[2026-06-04 22:38:27] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 4.639 ms - -[0m
+[2026-06-04 22:38:27] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 5.816 ms - 70[0m
+[2026-06-04 23:01:51] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 172.681 ms - 405[0m
+[2026-06-04 23:01:51] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 6.544 ms - -[0m
+[2026-06-04 23:01:51] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 35.388 ms - -[0m
+[2026-06-04 23:01:51] [32minfo[39m: [0mGET /api/postas [32m200[0m 38.655 ms - -[0m
+[2026-06-04 23:01:51] [32minfo[39m: [0mGET /api/postas [36m304[0m 42.956 ms - -[0m
+[2026-06-04 23:01:51] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 45.127 ms - -[0m
+[2026-06-04 23:01:51] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 46.942 ms - 70[0m
+[2026-06-04 23:01:52] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.812 ms - -[0m
+[2026-06-04 23:01:52] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.743 ms - -[0m
+[2026-06-04 23:01:52] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.428 ms - -[0m
+[2026-06-04 23:01:52] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.523 ms - -[0m
+[2026-06-04 23:01:53] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.773 ms - -[0m
+[2026-06-04 23:01:53] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.573 ms - -[0m
+[2026-06-04 23:01:54] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.670 ms - -[0m
+[2026-06-04 23:01:54] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.730 ms - -[0m
+[2026-06-04 23:01:54] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.523 ms - -[0m
+[2026-06-04 23:01:54] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.791 ms - -[0m
+[2026-06-04 23:01:55] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.988 ms - -[0m
+[2026-06-04 23:01:55] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.279 ms - 71[0m
+[2026-06-04 23:01:55] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.000 ms - -[0m
+[2026-06-04 23:01:55] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.788 ms - -[0m
+[2026-06-04 23:01:55] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.775 ms - -[0m
+[2026-06-04 23:01:55] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 4.692 ms - -[0m
+[2026-06-04 23:01:55] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 4.715 ms - 70[0m
+[2026-06-04 23:01:55] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 5.862 ms - -[0m
+[2026-06-04 23:19:12] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 27.066 ms - -[0m
+[2026-06-04 23:19:12] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 27.374 ms - -[0m
+[2026-06-04 23:20:42] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 26.810 ms - 71[0m
+[2026-06-04 23:20:42] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 28.104 ms - -[0m
+[2026-06-04 23:20:43] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.476 ms - -[0m
+[2026-06-04 23:20:43] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.411 ms - -[0m
+[2026-06-04 23:20:43] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.705 ms - -[0m
+[2026-06-04 23:20:43] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.075 ms - -[0m
+[2026-06-04 23:23:23] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 127.692 ms - -[0m
+[2026-06-04 23:23:23] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.856 ms - -[0m
+[2026-06-04 23:24:51] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 24.071 ms - -[0m
+[2026-06-04 23:26:32] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 24.168 ms - -[0m
+[2026-06-04 23:26:32] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.639 ms - -[0m
+[2026-06-04 23:29:05] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 27.037 ms - -[0m
+[2026-06-04 23:29:05] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 27.344 ms - -[0m
+[2026-06-04 23:29:06] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.914 ms - -[0m
+[2026-06-04 23:29:06] [32minfo[39m: [0mGET /api/postas [32m200[0m 2.423 ms - -[0m
+[2026-06-04 23:29:07] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.709 ms - -[0m
+[2026-06-04 23:29:07] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.847 ms - -[0m
+[2026-06-04 23:29:16] [32minfo[39m: [0mGET /api/programas [32m200[0m 0.533 ms - -[0m
+[2026-06-04 23:29:16] [32minfo[39m: [0mGET /api/programas [32m200[0m 0.564 ms - -[0m
+[2026-06-04 23:29:25] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.509 ms - -[0m
+[2026-06-04 23:29:25] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.664 ms - -[0m
+[2026-06-04 23:29:26] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.357 ms - -[0m
+[2026-06-04 23:29:26] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.324 ms - -[0m
+[2026-06-04 23:29:27] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.656 ms - -[0m
+[2026-06-04 23:29:27] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.535 ms - -[0m
+[2026-06-04 23:29:27] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.526 ms - -[0m
+[2026-06-04 23:29:27] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.532 ms - -[0m
+[2026-06-04 23:29:36] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.603 ms - -[0m
+[2026-06-04 23:29:36] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.835 ms - -[0m
+[2026-06-04 23:29:36] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 1.454 ms - -[0m
+[2026-06-04 23:29:36] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 1.873 ms - 70[0m
+[2026-06-04 23:29:36] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 26.207 ms - -[0m
+[2026-06-04 23:29:36] [32minfo[39m: [0mGET /api/postas [32m200[0m 29.269 ms - -[0m
+[2026-06-04 23:29:54] [32minfo[39m: [0mGET /api/programas [36m304[0m 2.146 ms - -[0m
+[2026-06-04 23:29:54] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.631 ms - -[0m
+[2026-06-04 23:29:55] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.731 ms - -[0m
+[2026-06-04 23:29:55] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.833 ms - -[0m
+[2026-06-04 23:29:56] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.498 ms - -[0m
+[2026-06-04 23:29:56] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.585 ms - -[0m
+[2026-06-04 23:29:56] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.617 ms - -[0m
+[2026-06-04 23:29:56] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.555 ms - -[0m
+[2026-06-04 23:29:57] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.968 ms - -[0m
+[2026-06-04 23:29:57] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.950 ms - -[0m
+[2026-06-04 23:30:08] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.660 ms - -[0m
+[2026-06-04 23:30:08] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 2.473 ms - 71[0m
+[2026-06-04 23:30:08] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.572 ms - -[0m
+[2026-06-04 23:30:08] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.633 ms - -[0m
+[2026-06-04 23:30:09] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.849 ms - -[0m
+[2026-06-04 23:30:09] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.118 ms - -[0m
+[2026-06-04 23:30:19] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.598 ms - -[0m
+[2026-06-04 23:30:19] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.533 ms - -[0m
+[2026-06-04 23:30:27] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.644 ms - -[0m
+[2026-06-04 23:30:27] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.760 ms - -[0m
+[2026-06-04 23:40:06] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 32.890 ms - -[0m
+[2026-06-04 23:40:06] [32minfo[39m: [0mGET /api/postas [32m200[0m 34.923 ms - -[0m
+[2026-06-04 23:40:06] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 38.038 ms - -[0m
+[2026-06-04 23:40:06] [32minfo[39m: [0mGET /api/postas [32m200[0m 38.410 ms - -[0m
+[2026-06-04 23:40:06] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 42.645 ms - 70[0m
+[2026-06-04 23:40:06] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 42.830 ms - -[0m
+[2026-06-04 23:40:07] [32minfo[39m: [0mGET /api/programas [36m304[0m 1.870 ms - -[0m
+[2026-06-04 23:40:07] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.805 ms - -[0m
+[2026-06-04 23:40:07] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.850 ms - -[0m
+[2026-06-04 23:40:07] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.625 ms - 71[0m
+[2026-06-04 23:40:08] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.433 ms - -[0m
+[2026-06-04 23:40:08] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.518 ms - -[0m
+[2026-06-04 23:40:09] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.843 ms - -[0m
+[2026-06-04 23:40:09] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.877 ms - -[0m
+[2026-06-04 23:41:09] [32minfo[39m: [0mGET /api/programas [36m304[0m 24.501 ms - -[0m
+[2026-06-04 23:41:09] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.599 ms - -[0m
+[2026-06-04 23:41:09] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.703 ms - -[0m
+[2026-06-04 23:41:09] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.976 ms - -[0m
+[2026-06-04 23:41:11] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.636 ms - -[0m
+[2026-06-04 23:41:11] [32minfo[39m: [0mGET /api/horarios [36m304[0m 25.079 ms - -[0m
+[2026-06-04 23:41:12] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.325 ms - -[0m
+[2026-06-04 23:41:12] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.641 ms - -[0m
+[2026-06-04 23:41:15] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.693 ms - -[0m
+[2026-06-04 23:41:15] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.067 ms - -[0m
+[2026-06-04 23:41:16] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.803 ms - -[0m
+[2026-06-04 23:41:16] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.028 ms - -[0m
+[2026-06-04 23:41:17] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.666 ms - -[0m
+[2026-06-04 23:41:17] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.694 ms - -[0m
+[2026-06-04 23:41:17] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.544 ms - -[0m
+[2026-06-04 23:41:17] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.486 ms - -[0m
+[2026-06-04 23:41:18] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.131 ms - -[0m
+[2026-06-04 23:41:18] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.253 ms - -[0m
+[2026-06-04 23:41:18] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.762 ms - -[0m
+[2026-06-04 23:41:18] [32minfo[39m: [0mGET /api/postas [32m200[0m 29.513 ms - -[0m
+[2026-06-04 23:41:18] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 33.053 ms - 70[0m
+[2026-06-04 23:41:18] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 33.928 ms - -[0m
+[2026-06-05 03:23:30] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 134.595 ms - -[0m
+[2026-06-05 03:23:30] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.781 ms - -[0m
+[2026-06-05 03:23:36] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 81.354 ms - 405[0m
+[2026-06-05 03:23:36] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.855 ms - -[0m
+[2026-06-05 03:23:36] [32minfo[39m: [0mGET /api/postas [32m200[0m 5.447 ms - -[0m
+[2026-06-05 03:23:36] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 33.092 ms - -[0m
+[2026-06-05 03:23:36] [32minfo[39m: [0mGET /api/postas [36m304[0m 36.138 ms - -[0m
+[2026-06-05 03:23:36] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 38.693 ms - -[0m
+[2026-06-05 03:23:36] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 41.588 ms - 70[0m
+[2026-06-05 03:23:37] [32minfo[39m: [0mGET /api/programas [36m304[0m 1.747 ms - -[0m
+[2026-06-05 03:23:37] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.673 ms - -[0m
+[2026-06-05 03:23:38] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.745 ms - -[0m
+[2026-06-05 03:23:38] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.806 ms - -[0m
+[2026-06-05 03:23:38] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.700 ms - -[0m
+[2026-06-05 03:23:38] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.486 ms - -[0m
+[2026-06-05 03:23:39] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.072 ms - -[0m
+[2026-06-05 03:23:39] [32minfo[39m: [0mGET /api/postas [32m200[0m 2.062 ms - -[0m
+[2026-06-05 03:23:40] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.981 ms - -[0m
+[2026-06-05 03:23:40] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.591 ms - 71[0m
+[2026-06-05 03:23:40] [32minfo[39m: [0mGET /api/programas [32m200[0m 0.602 ms - -[0m
+[2026-06-05 03:23:40] [32minfo[39m: [0mGET /api/programas [36m304[0m 2.280 ms - -[0m
+[2026-06-05 03:23:42] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.764 ms - -[0m
+[2026-06-05 03:23:42] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.663 ms - 71[0m
+[2026-06-05 03:23:43] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.365 ms - -[0m
+[2026-06-05 03:23:43] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.462 ms - -[0m
+[2026-06-05 03:23:44] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.550 ms - -[0m
+[2026-06-05 03:23:44] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.893 ms - -[0m
+[2026-06-05 03:23:53] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.618 ms - -[0m
+[2026-06-05 03:23:53] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.772 ms - -[0m
+[2026-06-05 05:23:03] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-05 05:23:03] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-05 05:23:03] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-05 05:23:03] [32minfo[39m: 🌍 Entorno: development
+[2026-06-07 19:54:08] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-07 19:54:08] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-07 19:54:08] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-07 19:54:08] [32minfo[39m: 🌍 Entorno: development
+[2026-06-07 19:54:17] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 42.359 ms - -[0m
+[2026-06-07 19:54:17] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.401 ms - -[0m
+[2026-06-07 19:58:37] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 215.018 ms - 405[0m
+[2026-06-07 19:58:37] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 4.839 ms - -[0m
+[2026-06-07 19:58:37] [32minfo[39m: [0mGET /api/postas [32m200[0m 6.468 ms - -[0m
+[2026-06-07 19:58:37] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 39.198 ms - -[0m
+[2026-06-07 19:58:37] [32minfo[39m: [0mGET /api/postas [36m304[0m 40.376 ms - -[0m
+[2026-06-07 19:58:37] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 49.807 ms - -[0m
+[2026-06-07 19:58:37] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 47.097 ms - 70[0m
+[2026-06-07 19:58:39] [32minfo[39m: [0mGET /api/programas [36m304[0m 2.314 ms - -[0m
+[2026-06-07 19:58:39] [32minfo[39m: [0mGET /api/programas [32m200[0m 2.238 ms - -[0m
+[2026-06-07 19:58:40] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.198 ms - 71[0m
+[2026-06-07 19:58:40] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.569 ms - -[0m
+[2026-06-07 19:58:41] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.808 ms - -[0m
+[2026-06-07 19:58:41] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.658 ms - -[0m
+[2026-06-07 19:58:42] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.151 ms - -[0m
+[2026-06-07 19:58:42] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.623 ms - -[0m
+[2026-06-07 19:58:46] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.716 ms - -[0m
+[2026-06-07 19:58:46] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.705 ms - -[0m
+[2026-06-07 19:58:46] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.526 ms - -[0m
+[2026-06-07 19:58:46] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.539 ms - -[0m
+[2026-06-07 19:58:46] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 1.563 ms - 70[0m
+[2026-06-07 19:58:46] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 4.305 ms - -[0m
+[2026-06-07 19:58:46] [32minfo[39m: [0mGET /api/programas [36m304[0m 1.997 ms - -[0m
+[2026-06-07 19:58:46] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.665 ms - -[0m
+[2026-06-07 19:58:47] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.033 ms - -[0m
+[2026-06-07 19:58:47] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.383 ms - -[0m
+[2026-06-07 19:58:47] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.050 ms - -[0m
+[2026-06-07 19:58:47] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 2.504 ms - 70[0m
+[2026-06-07 19:58:47] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 5.394 ms - -[0m
+[2026-06-07 19:58:47] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.799 ms - -[0m
+[2026-06-07 19:58:49] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.971 ms - -[0m
+[2026-06-07 19:58:49] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.890 ms - -[0m
+[2026-06-07 19:58:50] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.698 ms - -[0m
+[2026-06-07 19:58:50] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 1.179 ms - -[0m
+[2026-06-07 19:58:50] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.606 ms - -[0m
+[2026-06-07 19:58:50] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 2.066 ms - 70[0m
+[2026-06-07 19:58:50] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.803 ms - -[0m
+[2026-06-07 19:58:50] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.470 ms - -[0m
+[2026-06-07 20:11:16] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-07 20:11:16] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-07 20:11:16] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-07 20:11:16] [32minfo[39m: 🌍 Entorno: development
+[2026-06-09 17:35:00] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-09 17:35:00] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-09 17:35:00] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-09 17:35:00] [32minfo[39m: 🌍 Entorno: development
+[2026-06-09 17:35:14] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 26.826 ms - -[0m
+[2026-06-09 17:35:14] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.263 ms - -[0m
+[2026-06-09 17:36:11] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 108.419 ms - 405[0m
+[2026-06-09 17:36:11] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 7.304 ms - -[0m
+[2026-06-09 17:36:11] [32minfo[39m: [0mGET /api/postas [36m304[0m 48.425 ms - -[0m
+[2026-06-09 17:36:11] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 49.261 ms - -[0m
+[2026-06-09 17:36:11] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 47.663 ms - 70[0m
+[2026-06-09 17:36:11] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 40.094 ms - -[0m
+[2026-06-09 17:36:11] [32minfo[39m: [0mGET /api/postas [32m200[0m 44.846 ms - -[0m
+[2026-06-09 17:44:22] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 33.537 ms - -[0m
+[2026-06-09 17:44:22] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 37.575 ms - -[0m
+[2026-06-09 17:44:22] [32minfo[39m: [0mGET /api/postas [36m304[0m 41.666 ms - -[0m
+[2026-06-09 17:44:22] [32minfo[39m: [0mGET /api/postas [32m200[0m 40.054 ms - -[0m
+[2026-06-09 17:44:22] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 42.209 ms - 70[0m
+[2026-06-09 17:44:22] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 136.006 ms - -[0m
+[2026-06-09 17:44:48] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.101 ms - -[0m
+[2026-06-09 17:44:48] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.673 ms - -[0m
+[2026-06-09 17:44:48] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 3.401 ms - -[0m
+[2026-06-09 17:44:48] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 3.654 ms - -[0m
+[2026-06-09 17:44:48] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.949 ms - -[0m
+[2026-06-09 17:44:48] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 3.814 ms - 70[0m
+[2026-06-09 17:44:57] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.341 ms - -[0m
+[2026-06-09 17:44:57] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.814 ms - -[0m
+[2026-06-09 17:48:41] [32minfo[39m: [0mGET /api/programas [36m304[0m 24.397 ms - -[0m
+[2026-06-09 17:48:41] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.606 ms - -[0m
+[2026-06-09 17:48:42] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 3.188 ms - -[0m
+[2026-06-09 17:48:42] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.227 ms - -[0m
+[2026-06-09 17:48:43] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.804 ms - -[0m
+[2026-06-09 17:48:43] [32minfo[39m: [0mGET /api/horarios [32m200[0m 24.781 ms - -[0m
+[2026-06-09 17:48:43] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.965 ms - -[0m
+[2026-06-09 17:48:43] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.605 ms - -[0m
+[2026-06-09 17:48:44] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.652 ms - -[0m
+[2026-06-09 17:48:44] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.704 ms - -[0m
+[2026-06-09 17:48:44] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.739 ms - -[0m
+[2026-06-09 17:48:44] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.791 ms - -[0m
+[2026-06-09 17:48:45] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.745 ms - -[0m
+[2026-06-09 17:48:45] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.029 ms - -[0m
+[2026-06-09 17:48:45] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.846 ms - -[0m
+[2026-06-09 17:48:45] [32minfo[39m: [0mGET /api/programas [36m304[0m 2.697 ms - -[0m
+[2026-06-09 17:48:46] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.034 ms - -[0m
+[2026-06-09 17:48:46] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.872 ms - 71[0m
+[2026-06-09 17:48:46] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.879 ms - -[0m
+[2026-06-09 17:48:46] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.587 ms - -[0m
+[2026-06-09 17:48:47] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.920 ms - -[0m
+[2026-06-09 17:48:47] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.222 ms - -[0m
+[2026-06-09 17:55:52] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 92.782 ms - 405[0m
+[2026-06-09 17:55:52] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.956 ms - -[0m
+[2026-06-09 17:55:52] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 32.786 ms - -[0m
+[2026-06-09 17:55:52] [32minfo[39m: [0mGET /api/postas [36m304[0m 36.267 ms - -[0m
+[2026-06-09 17:55:52] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 40.194 ms - -[0m
+[2026-06-09 17:55:52] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 39.868 ms - 70[0m
+[2026-06-09 17:55:52] [32minfo[39m: [0mGET /api/postas [32m200[0m 139.710 ms - -[0m
+[2026-06-09 17:55:56] [32minfo[39m: [0mGET /api/programas [36m304[0m 1.759 ms - -[0m
+[2026-06-09 17:55:56] [32minfo[39m: [0mGET /api/programas [32m200[0m 2.474 ms - -[0m
+[2026-06-09 17:55:56] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.869 ms - -[0m
+[2026-06-09 17:55:56] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.645 ms - -[0m
+[2026-06-09 17:55:57] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.235 ms - -[0m
+[2026-06-09 17:55:57] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.563 ms - -[0m
+[2026-06-09 17:55:57] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.534 ms - -[0m
+[2026-06-09 17:55:57] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.940 ms - -[0m
+[2026-06-09 17:56:05] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.654 ms - -[0m
+[2026-06-09 17:56:05] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.753 ms - -[0m
+[2026-06-09 17:56:18] [32minfo[39m: [0mGET /api/programas?categoria=infantil&activo=true [32m200[0m 0.655 ms - 448[0m
+[2026-06-09 17:56:18] [32minfo[39m: [0mGET /api/programas?categoria=mujer&activo=true [32m200[0m 0.591 ms - 421[0m
+[2026-06-09 17:56:19] [32minfo[39m: [0mGET /api/programas?categoria=cardiovascular&activo=true [32m200[0m 0.705 ms - 456[0m
+[2026-06-09 17:56:19] [32minfo[39m: [0mGET /api/programas?categoria=salud_mental&activo=true [32m200[0m 0.579 ms - 425[0m
+[2026-06-09 17:56:20] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.668 ms - -[0m
+[2026-06-09 17:56:26] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.718 ms - -[0m
+[2026-06-09 17:56:26] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.032 ms - -[0m
+[2026-06-09 17:56:27] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.656 ms - -[0m
+[2026-06-09 17:56:27] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.912 ms - -[0m
+[2026-06-09 17:56:28] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.633 ms - -[0m
+[2026-06-09 17:56:28] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.855 ms - -[0m
+[2026-06-09 17:56:30] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.604 ms - -[0m
+[2026-06-09 17:56:30] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.874 ms - -[0m
+[2026-06-09 17:56:37] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.648 ms - -[0m
+[2026-06-09 17:56:37] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.865 ms - -[0m
+[2026-06-09 17:56:38] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.669 ms - -[0m
+[2026-06-09 17:56:38] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.888 ms - -[0m
+[2026-06-09 17:56:40] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.621 ms - -[0m
+[2026-06-09 17:56:40] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.878 ms - -[0m
+[2026-06-09 17:56:42] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.564 ms - -[0m
+[2026-06-09 17:56:42] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.984 ms - -[0m
+[2026-06-09 17:56:43] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.674 ms - -[0m
+[2026-06-09 17:56:43] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.659 ms - -[0m
+[2026-06-09 17:56:43] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.615 ms - -[0m
+[2026-06-09 17:56:43] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.841 ms - -[0m
+[2026-06-09 18:01:56] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 25.406 ms - -[0m
+[2026-06-09 18:01:56] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 26.668 ms - -[0m
+[2026-06-09 18:01:56] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.894 ms - -[0m
+[2026-06-09 18:01:56] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.572 ms - -[0m
+[2026-06-09 18:01:58] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.760 ms - -[0m
+[2026-06-09 18:01:58] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.701 ms - -[0m
+[2026-06-09 18:02:07] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.283 ms - -[0m
+[2026-06-09 18:02:07] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.685 ms - -[0m
+[2026-06-09 18:02:08] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.654 ms - -[0m
+[2026-06-09 18:02:08] [32minfo[39m: [0mGET /api/programas [32m200[0m 0.895 ms - -[0m
+[2026-06-09 18:02:09] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.983 ms - -[0m
+[2026-06-09 18:02:09] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.305 ms - -[0m
+[2026-06-09 18:02:09] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 1.063 ms - 70[0m
+[2026-06-09 18:02:09] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 27.833 ms - -[0m
+[2026-06-09 18:02:09] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 30.221 ms - -[0m
+[2026-06-09 18:02:09] [32minfo[39m: [0mGET /api/postas [32m200[0m 30.376 ms - -[0m
+[2026-06-09 18:02:14] [32minfo[39m: [0mGET /api/programas [36m304[0m 1.847 ms - -[0m
+[2026-06-09 18:02:14] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.579 ms - -[0m
+[2026-06-09 18:02:16] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.737 ms - 71[0m
+[2026-06-09 18:02:16] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.702 ms - -[0m
+[2026-06-09 18:02:19] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.456 ms - -[0m
+[2026-06-09 18:02:19] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.763 ms - -[0m
+[2026-06-09 18:02:21] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.515 ms - -[0m
+[2026-06-09 18:02:21] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.759 ms - -[0m
+[2026-06-09 18:02:23] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.620 ms - -[0m
+[2026-06-09 18:02:23] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.788 ms - -[0m
+[2026-06-09 18:02:23] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.508 ms - -[0m
+[2026-06-09 18:02:23] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.422 ms - -[0m
+[2026-06-09 18:02:24] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.748 ms - -[0m
+[2026-06-09 18:02:24] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.757 ms - -[0m
+[2026-06-09 18:02:24] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.508 ms - -[0m
+[2026-06-09 18:02:24] [32minfo[39m: [0mGET /api/programas [32m200[0m 2.082 ms - -[0m
+[2026-06-09 18:02:25] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.517 ms - -[0m
+[2026-06-09 18:02:25] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.710 ms - -[0m
+[2026-06-09 18:02:25] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.782 ms - -[0m
+[2026-06-09 18:02:25] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.093 ms - -[0m
+[2026-06-09 18:02:25] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 1.118 ms - -[0m
+[2026-06-09 18:02:25] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 3.074 ms - 70[0m
+[2026-06-09 18:02:25] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.544 ms - -[0m
+[2026-06-09 18:02:25] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.462 ms - -[0m
+[2026-06-09 18:02:29] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.667 ms - -[0m
+[2026-06-09 18:02:29] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 0.876 ms - -[0m
+[2026-06-09 18:02:29] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.592 ms - -[0m
+[2026-06-09 18:02:29] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 0.837 ms - 70[0m
+[2026-06-09 18:02:29] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.508 ms - -[0m
+[2026-06-09 18:02:29] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.837 ms - -[0m
+[2026-06-09 18:02:36] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.439 ms - -[0m
+[2026-06-09 18:02:36] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.474 ms - -[0m
+[2026-06-09 18:02:41] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.782 ms - -[0m
+[2026-06-09 18:02:41] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.780 ms - -[0m
+[2026-06-09 18:02:42] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.580 ms - -[0m
+[2026-06-09 18:02:42] [32minfo[39m: [0mGET /api/programas [32m200[0m 0.514 ms - -[0m
+[2026-06-09 18:02:44] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.567 ms - -[0m
+[2026-06-09 18:02:44] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.488 ms - -[0m
+[2026-06-09 18:02:44] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.543 ms - -[0m
+[2026-06-09 18:02:44] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.546 ms - -[0m
+[2026-06-09 18:02:47] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.767 ms - -[0m
+[2026-06-09 18:02:47] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.849 ms - -[0m
+[2026-06-09 18:02:47] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.609 ms - -[0m
+[2026-06-09 18:02:47] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.536 ms - -[0m
+[2026-06-09 18:03:02] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.386 ms - -[0m
+[2026-06-09 18:03:02] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.995 ms - -[0m
+[2026-06-09 18:03:02] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 2.404 ms - 70[0m
+[2026-06-09 18:03:02] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 2.208 ms - -[0m
+[2026-06-09 18:03:02] [32minfo[39m: [0mGET /api/postas [32m200[0m 27.276 ms - -[0m
+[2026-06-09 18:03:02] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 28.310 ms - -[0m
+[2026-06-09 18:03:02] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.559 ms - -[0m
+[2026-06-09 18:03:02] [32minfo[39m: [0mGET /api/programas [32m200[0m 2.198 ms - -[0m
+[2026-06-09 18:03:03] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.364 ms - -[0m
+[2026-06-09 18:03:03] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.790 ms - -[0m
+[2026-06-09 18:03:03] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.395 ms - -[0m
+[2026-06-09 18:03:03] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.527 ms - -[0m
+[2026-06-09 18:03:06] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.641 ms - -[0m
+[2026-06-09 18:03:06] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.607 ms - -[0m
+[2026-06-09 18:03:08] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.556 ms - -[0m
+[2026-06-09 18:03:08] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.425 ms - -[0m
+[2026-06-09 18:03:25] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.684 ms - -[0m
+[2026-06-09 18:03:25] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.985 ms - -[0m
+[2026-06-09 18:03:29] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.510 ms - -[0m
+[2026-06-09 18:03:29] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.517 ms - -[0m
+[2026-06-09 18:03:32] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.776 ms - -[0m
+[2026-06-09 18:03:32] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 2.998 ms - 71[0m
+[2026-06-09 18:03:34] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.451 ms - -[0m
+[2026-06-09 18:03:34] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.469 ms - -[0m
+[2026-06-09 18:03:38] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.494 ms - -[0m
+[2026-06-09 18:03:38] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.652 ms - -[0m
+[2026-06-09 18:03:50] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.550 ms - -[0m
+[2026-06-09 18:03:50] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.867 ms - -[0m
+[2026-06-09 18:03:59] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.987 ms - -[0m
+[2026-06-09 18:03:59] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.779 ms - -[0m
+[2026-06-09 18:04:04] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.757 ms - -[0m
+[2026-06-09 18:04:04] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.011 ms - -[0m
+[2026-06-09 18:04:05] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.510 ms - -[0m
+[2026-06-09 18:04:05] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.496 ms - -[0m
+[2026-06-09 18:04:06] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.612 ms - -[0m
+[2026-06-09 18:04:06] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.202 ms - -[0m
+[2026-06-09 18:04:06] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.754 ms - -[0m
+[2026-06-09 18:04:06] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.840 ms - -[0m
+[2026-06-09 18:04:08] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.603 ms - -[0m
+[2026-06-09 18:04:08] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.619 ms - -[0m
+[2026-06-09 18:04:08] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.611 ms - -[0m
+[2026-06-09 18:04:08] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.819 ms - -[0m
+[2026-06-09 18:04:09] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.560 ms - -[0m
+[2026-06-09 18:04:09] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.158 ms - -[0m
+[2026-06-09 18:04:10] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.670 ms - -[0m
+[2026-06-09 18:04:10] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.912 ms - -[0m
+[2026-06-09 18:04:10] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.583 ms - -[0m
+[2026-06-09 18:04:10] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.798 ms - -[0m
+[2026-06-09 18:04:52] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 24.727 ms - -[0m
+[2026-06-09 18:04:52] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.684 ms - -[0m
+[2026-06-09 18:06:01] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 26.648 ms - -[0m
+[2026-06-09 18:06:01] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 27.101 ms - -[0m
+[2026-06-10 18:29:40] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-10 18:29:40] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-10 18:29:40] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-10 18:29:40] [32minfo[39m: 🌍 Entorno: development
+[2026-06-10 18:30:04] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 49.785 ms - -[0m
+[2026-06-10 18:30:04] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 55.479 ms - -[0m
+[2026-06-10 18:30:11] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.035 ms - -[0m
+[2026-06-10 18:30:11] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.898 ms - -[0m
+[2026-06-10 18:30:21] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 5.703 ms - -[0m
+[2026-06-10 18:30:21] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.862 ms - -[0m
+[2026-06-10 18:40:12] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 74.453 ms - -[0m
+[2026-06-10 18:40:12] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.888 ms - -[0m
+[2026-06-10 18:40:14] [32minfo[39m: [0mGET /api/postas [36m304[0m 7.661 ms - -[0m
+[2026-06-10 18:40:14] [32minfo[39m: [0mGET /api/postas [32m200[0m 24.478 ms - -[0m
+[2026-06-10 18:41:18] [32minfo[39m: [0mGET /api/postas [36m304[0m 23.415 ms - -[0m
+[2026-06-10 18:41:18] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.936 ms - -[0m
+[2026-06-10 18:41:24] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.342 ms - -[0m
+[2026-06-10 18:41:24] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.695 ms - -[0m
+[2026-06-10 18:41:25] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.324 ms - -[0m
+[2026-06-10 18:41:25] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 25.038 ms - -[0m
+[2026-06-10 19:05:56] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 122.767 ms - -[0m
+[2026-06-10 19:05:56] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.013 ms - -[0m
+[2026-06-10 19:05:58] [32minfo[39m: [0mGET /api/postas [36m304[0m 5.744 ms - -[0m
+[2026-06-10 19:05:58] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.155 ms - -[0m
+[2026-06-10 19:06:04] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 121.984 ms - 405[0m
+[2026-06-10 19:06:04] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 5.496 ms - -[0m
+[2026-06-10 19:06:04] [32minfo[39m: [0mGET /api/postas [32m200[0m 2.601 ms - -[0m
+[2026-06-10 19:06:04] [32minfo[39m: [0mGET /api/postas [36m304[0m 35.939 ms - -[0m
+[2026-06-10 19:06:04] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 40.702 ms - -[0m
+[2026-06-10 19:06:04] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 44.746 ms - -[0m
+[2026-06-10 19:06:04] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 1.230 ms - -[0m
+[2026-06-10 19:06:05] [32minfo[39m: [0mGET /api/programas [36m304[0m 8.458 ms - -[0m
+[2026-06-10 19:06:05] [32minfo[39m: [0mGET /api/programas [36m304[0m 1.345 ms - -[0m
+[2026-06-10 19:06:06] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.210 ms - -[0m
+[2026-06-10 19:06:06] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.173 ms - -[0m
+[2026-06-10 19:06:06] [32minfo[39m: [0mGET /api/horarios [36m304[0m 3.117 ms - -[0m
+[2026-06-10 19:06:06] [32minfo[39m: [0mGET /api/horarios [32m200[0m 2.861 ms - -[0m
+[2026-06-10 19:06:07] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.940 ms - -[0m
+[2026-06-10 19:06:07] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.938 ms - -[0m
+[2026-06-10 19:06:08] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.090 ms - -[0m
+[2026-06-10 19:06:08] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.472 ms - -[0m
+[2026-06-10 19:06:08] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.761 ms - -[0m
+[2026-06-10 19:06:08] [32minfo[39m: [0mGET /api/postas [32m200[0m 2.706 ms - -[0m
+[2026-06-10 19:06:08] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 3.132 ms - -[0m
+[2026-06-10 19:06:08] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 4.132 ms - 70[0m
+[2026-06-10 19:25:59] [32minfo[39m: [0mGET /api/programas [36m304[0m 38.029 ms - -[0m
+[2026-06-10 19:25:59] [32minfo[39m: [0mGET /api/programas [32m200[0m 39.961 ms - -[0m
+[2026-06-10 19:25:59] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.979 ms - -[0m
+[2026-06-10 19:25:59] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 2.424 ms - -[0m
+[2026-06-10 19:25:59] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 9.453 ms - -[0m
+[2026-06-10 19:25:59] [32minfo[39m: [0mGET /api/postas [36m304[0m 50.188 ms - -[0m
+[2026-06-10 19:25:59] [32minfo[39m: [0mGET /api/postas [32m200[0m 50.984 ms - -[0m
+[2026-06-10 19:25:59] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 52.160 ms - 70[0m
+[2026-06-10 19:26:00] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.373 ms - -[0m
+[2026-06-10 19:26:00] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.257 ms - -[0m
+[2026-06-10 19:26:00] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.693 ms - -[0m
+[2026-06-10 19:26:00] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.526 ms - -[0m
+[2026-06-10 19:26:01] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.055 ms - -[0m
+[2026-06-10 19:26:01] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.161 ms - -[0m
+[2026-06-10 19:26:02] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.764 ms - -[0m
+[2026-06-10 19:26:02] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.640 ms - -[0m
+[2026-06-10 19:26:03] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.467 ms - -[0m
+[2026-06-10 19:26:03] [32minfo[39m: [0mGET /api/horarios [36m304[0m 2.072 ms - -[0m
+[2026-06-10 19:26:13] [32minfo[39m: [0mGET /api/programas [36m304[0m 3.237 ms - -[0m
+[2026-06-10 19:26:13] [32minfo[39m: [0mGET /api/programas [32m200[0m 2.713 ms - -[0m
+[2026-06-10 19:26:14] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.044 ms - -[0m
+[2026-06-10 19:26:14] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 2.758 ms - 71[0m
+[2026-06-10 19:26:17] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.083 ms - -[0m
+[2026-06-10 19:26:17] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.035 ms - -[0m
+[2026-06-10 19:26:17] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.228 ms - -[0m
+[2026-06-10 19:26:17] [32minfo[39m: [0mGET /api/postas [32m200[0m 2.296 ms - -[0m
+[2026-06-10 19:26:17] [32minfo[39m: [0mGET /api/noticias?limit=3 [32m200[0m 3.578 ms - 70[0m
+[2026-06-10 19:26:17] [32minfo[39m: [0mGET /api/noticias?limit=3 [36m304[0m 5.224 ms - -[0m
+[2026-06-10 19:26:40] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.782 ms - -[0m
+[2026-06-10 19:26:40] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.686 ms - -[0m
+[2026-06-10 19:26:41] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.938 ms - 71[0m
+[2026-06-10 19:26:41] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.942 ms - -[0m
+[2026-06-10 19:26:46] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.789 ms - -[0m
+[2026-06-10 19:26:46] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.173 ms - -[0m
+[2026-06-10 19:26:56] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.752 ms - -[0m
+[2026-06-10 19:26:56] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.833 ms - -[0m
+[2026-06-10 19:27:07] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.799 ms - -[0m
+[2026-06-10 19:27:07] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.590 ms - -[0m
+[2026-06-10 19:27:15] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.872 ms - -[0m
+[2026-06-10 19:27:15] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.870 ms - -[0m
+[2026-06-10 19:27:34] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.435 ms - -[0m
+[2026-06-10 19:27:34] [32minfo[39m: [0mGET /api/postas [32m200[0m 28.766 ms - -[0m
+[2026-06-10 20:02:25] [32minfo[39m: [0mGET /api/postas [36m304[0m 139.214 ms - -[0m
+[2026-06-10 20:02:25] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 141.274 ms - -[0m
+[2026-06-10 20:02:25] [32minfo[39m: [0mGET /api/postas [32m200[0m 141.133 ms - -[0m
+[2026-06-10 20:02:25] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 143.642 ms - -[0m
+[2026-06-10 20:02:25] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 170.220 ms - 70[0m
+[2026-06-10 20:02:25] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 167.042 ms - 70[0m
+[2026-06-10 20:02:36] [32minfo[39m: [0mGET /api/programas [36m304[0m 2.111 ms - -[0m
+[2026-06-10 20:02:36] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.648 ms - -[0m
+[2026-06-10 20:02:37] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.883 ms - -[0m
+[2026-06-10 20:02:37] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.169 ms - -[0m
+[2026-06-10 20:02:38] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.857 ms - -[0m
+[2026-06-10 20:02:38] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.687 ms - -[0m
+[2026-06-10 20:02:39] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.192 ms - -[0m
+[2026-06-10 20:02:39] [32minfo[39m: [0mGET /api/postas [32m200[0m 2.837 ms - -[0m
+[2026-06-10 20:02:39] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.759 ms - -[0m
+[2026-06-10 20:02:39] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.882 ms - 71[0m
+[2026-06-10 20:02:40] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.718 ms - -[0m
+[2026-06-10 20:02:40] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.843 ms - -[0m
+[2026-06-10 20:02:40] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.627 ms - -[0m
+[2026-06-10 20:02:40] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.864 ms - -[0m
+[2026-06-10 20:02:42] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.873 ms - -[0m
+[2026-06-10 20:02:42] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.216 ms - -[0m
+[2026-06-10 20:02:42] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.940 ms - -[0m
+[2026-06-10 20:02:42] [32minfo[39m: [0mGET /api/horarios [32m200[0m 1.104 ms - -[0m
+[2026-06-10 20:02:43] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.617 ms - -[0m
+[2026-06-10 20:02:43] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.703 ms - 71[0m
+[2026-06-10 20:06:39] [32minfo[39m: [0mGET /api/horarios [36m304[0m 28.160 ms - -[0m
+[2026-06-10 20:06:39] [32minfo[39m: [0mGET /api/horarios [32m200[0m 140.530 ms - -[0m
+[2026-06-10 20:06:41] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.187 ms - -[0m
+[2026-06-10 20:06:41] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.750 ms - -[0m
+[2026-06-10 20:06:53] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.909 ms - -[0m
+[2026-06-10 20:06:53] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.171 ms - -[0m
+[2026-06-10 20:06:57] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 37.688 ms - 302[0m
+[2026-06-10 20:06:57] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.827 ms - -[0m
+[2026-06-10 20:07:06] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 1.384 ms - 304[0m
+[2026-06-10 20:07:06] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.391 ms - 351[0m
+[2026-06-10 20:16:07] [32minfo[39m: [0mGET /api/horarios [36m304[0m 30.272 ms - -[0m
+[2026-06-10 20:16:07] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.617 ms - -[0m
+[2026-06-10 20:16:17] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.804 ms - -[0m
+[2026-06-10 20:16:17] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.845 ms - -[0m
+[2026-06-10 20:16:19] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.735 ms - -[0m
+[2026-06-10 20:16:19] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.640 ms - -[0m
+[2026-06-10 20:16:20] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.849 ms - -[0m
+[2026-06-10 20:16:20] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.623 ms - -[0m
+[2026-06-10 20:16:20] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.634 ms - -[0m
+[2026-06-10 20:16:20] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.420 ms - -[0m
+[2026-06-10 20:16:20] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.976 ms - -[0m
+[2026-06-10 20:16:20] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.979 ms - -[0m
+[2026-06-10 20:16:21] [32minfo[39m: [0mGET /api/programas [36m304[0m 3.623 ms - -[0m
+[2026-06-10 20:16:21] [32minfo[39m: [0mGET /api/programas [32m200[0m 35.922 ms - -[0m
+[2026-06-10 20:16:21] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.552 ms - -[0m
+[2026-06-10 20:16:21] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.970 ms - -[0m
+[2026-06-10 20:16:21] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 1.990 ms - 350[0m
+[2026-06-10 20:16:21] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.485 ms - -[0m
+[2026-06-10 20:16:21] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 3.840 ms - 350[0m
+[2026-06-10 20:16:21] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 30.102 ms - -[0m
+[2026-06-10 20:16:21] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.948 ms - -[0m
+[2026-06-10 20:16:21] [32minfo[39m: [0mGET /api/programas [32m200[0m 0.687 ms - -[0m
+[2026-06-10 20:16:22] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.749 ms - -[0m
+[2026-06-10 20:16:22] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.542 ms - -[0m
+[2026-06-10 20:16:22] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.698 ms - -[0m
+[2026-06-10 20:16:22] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.564 ms - -[0m
+[2026-06-10 20:42:05] [32minfo[39m: [0mGET /api/horarios [36m304[0m 30.998 ms - -[0m
+[2026-06-10 20:42:05] [32minfo[39m: [0mGET /api/horarios [32m200[0m 31.457 ms - -[0m
+[2026-06-10 20:42:06] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 3.256 ms - -[0m
+[2026-06-10 20:42:06] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 3.309 ms - 351[0m
+[2026-06-10 20:42:06] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.567 ms - -[0m
+[2026-06-10 20:42:06] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.618 ms - -[0m
+[2026-06-10 20:42:07] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.759 ms - -[0m
+[2026-06-10 20:42:07] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.632 ms - -[0m
+[2026-06-10 20:42:09] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.517 ms - 351[0m
+[2026-06-10 20:42:09] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.616 ms - -[0m
+[2026-06-10 20:42:34] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.757 ms - -[0m
+[2026-06-10 20:42:34] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 3.636 ms - -[0m
+[2026-06-10 20:42:34] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 1.501 ms - -[0m
+[2026-06-10 20:42:34] [32minfo[39m: [0mGET /api/postas [32m200[0m 30.264 ms - -[0m
+[2026-06-10 20:42:34] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 33.929 ms - 350[0m
+[2026-06-10 20:42:34] [32minfo[39m: [0mGET /api/postas [36m304[0m 34.420 ms - -[0m
+[2026-06-10 20:42:35] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.899 ms - -[0m
+[2026-06-10 20:42:35] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.477 ms - -[0m
+[2026-06-10 20:42:35] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.664 ms - -[0m
+[2026-06-10 20:42:35] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.305 ms - -[0m
+[2026-06-10 20:42:35] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 1.870 ms - 350[0m
+[2026-06-10 20:42:35] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 4.330 ms - -[0m
+[2026-06-10 20:42:36] [32minfo[39m: [0mGET /api/programas [36m304[0m 1.958 ms - -[0m
+[2026-06-10 20:42:36] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.737 ms - -[0m
+[2026-06-10 20:42:36] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.937 ms - -[0m
+[2026-06-10 20:42:36] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.966 ms - 351[0m
+[2026-06-10 20:47:31] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 26.258 ms - -[0m
+[2026-06-10 20:47:32] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.265 ms - -[0m
+[2026-06-10 20:47:32] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.710 ms - -[0m
+[2026-06-10 20:47:33] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.267 ms - -[0m
+[2026-06-10 20:47:33] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 24.174 ms - -[0m
+[2026-06-10 20:47:35] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.474 ms - -[0m
+[2026-06-10 20:47:35] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.639 ms - -[0m
+[2026-06-10 20:47:37] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.797 ms - -[0m
+[2026-06-10 20:47:37] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.716 ms - -[0m
+[2026-06-10 20:47:40] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.757 ms - -[0m
+[2026-06-10 20:47:40] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.697 ms - -[0m
+[2026-06-10 20:47:41] [32minfo[39m: [0mGET /api/programas [36m304[0m 1.836 ms - -[0m
+[2026-06-10 20:47:41] [32minfo[39m: [0mGET /api/programas [32m200[0m 1.796 ms - -[0m
+[2026-06-10 20:47:43] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.939 ms - -[0m
+[2026-06-10 20:47:43] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.910 ms - -[0m
+[2026-06-10 20:47:43] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.931 ms - -[0m
+[2026-06-10 20:47:43] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 2.075 ms - -[0m
+[2026-06-10 20:47:43] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 29.705 ms - -[0m
+[2026-06-10 20:47:43] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 30.969 ms - 350[0m
+[2026-06-10 20:47:48] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.998 ms - -[0m
+[2026-06-10 20:47:48] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.584 ms - -[0m
+[2026-06-10 21:00:58] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 25.097 ms - -[0m
+[2026-06-10 21:00:58] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.704 ms - -[0m
+[2026-06-10 21:00:58] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.858 ms - -[0m
+[2026-06-10 21:00:58] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.610 ms - -[0m
+[2026-06-10 21:01:00] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.564 ms - -[0m
+[2026-06-10 21:01:00] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.597 ms - -[0m
+[2026-06-10 21:01:00] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.622 ms - -[0m
+[2026-06-10 21:01:00] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.594 ms - -[0m
+[2026-06-10 21:01:01] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.980 ms - -[0m
+[2026-06-10 21:01:01] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 23.603 ms - -[0m
+[2026-06-10 21:05:31] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 24.048 ms - -[0m
+[2026-06-10 21:49:49] [32minfo[39m: [0mGET /api/programas [36m304[0m 32.218 ms - -[0m
+[2026-06-10 21:49:49] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.666 ms - -[0m
+[2026-06-10 21:49:53] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.731 ms - -[0m
+[2026-06-10 21:49:53] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.807 ms - -[0m
+[2026-06-10 21:49:54] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.461 ms - -[0m
+[2026-06-10 21:49:54] [32minfo[39m: [0mGET /api/horarios [32m200[0m 26.929 ms - -[0m
+[2026-06-10 21:49:55] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.807 ms - -[0m
+[2026-06-10 21:49:55] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.587 ms - -[0m
+[2026-06-10 21:49:58] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.639 ms - -[0m
+[2026-06-10 21:49:58] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.617 ms - -[0m
+[2026-06-10 21:49:58] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.156 ms - -[0m
+[2026-06-10 21:49:58] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 2.030 ms - 350[0m
+[2026-06-10 21:49:58] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 3.216 ms - -[0m
+[2026-06-10 21:49:58] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 27.674 ms - -[0m
+[2026-06-10 21:50:04] [32minfo[39m: [0mGET /api/programas [36m304[0m 1.953 ms - -[0m
+[2026-06-10 21:50:04] [32minfo[39m: [0mGET /api/programas [32m200[0m 0.654 ms - -[0m
+[2026-06-10 21:50:05] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.780 ms - -[0m
+[2026-06-10 21:50:05] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.797 ms - -[0m
+[2026-06-10 21:50:06] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.573 ms - -[0m
+[2026-06-10 21:50:06] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.839 ms - -[0m
+[2026-06-10 21:50:07] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.522 ms - -[0m
+[2026-06-10 21:50:07] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.987 ms - -[0m
+[2026-06-10 21:50:22] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.312 ms - -[0m
+[2026-06-10 21:50:22] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.635 ms - -[0m
+[2026-06-10 21:50:22] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 2.573 ms - -[0m
+[2026-06-10 21:50:22] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 3.528 ms - -[0m
+[2026-06-10 21:50:22] [32minfo[39m: [0mGET /api/postas [32m200[0m 30.270 ms - -[0m
+[2026-06-10 21:50:22] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 35.782 ms - 350[0m
+[2026-06-10 21:58:41] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-10 21:58:41] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-10 21:58:41] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-10 21:58:41] [32minfo[39m: 🌍 Entorno: development
+[2026-06-10 21:58:50] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-10 21:58:50] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-10 21:58:50] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-10 21:58:50] [32minfo[39m: 🌍 Entorno: development
+[2026-06-10 21:58:53] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-10 21:58:53] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-10 21:58:53] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-10 21:58:53] [32minfo[39m: 🌍 Entorno: development
+[2026-06-10 21:59:17] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-10 21:59:17] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-10 21:59:17] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-10 21:59:17] [32minfo[39m: 🌍 Entorno: development
+[2026-06-10 21:59:26] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-10 21:59:26] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-10 21:59:26] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-10 21:59:26] [32minfo[39m: 🌍 Entorno: development
+[2026-06-10 22:05:19] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-10 22:05:19] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-10 22:05:19] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-10 22:05:19] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 04:01:30] [32minfo[39m: [0mGET /api/alertas/activas [33m404[0m 14.690 ms - 74[0m
+[2026-06-11 04:01:30] [32minfo[39m: [0mGET /api/alertas/activas [33m404[0m 0.260 ms - 74[0m
+[2026-06-11 04:01:30] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 120.522 ms - -[0m
+[2026-06-11 04:01:30] [32minfo[39m: [0mGET /api/postas [36m304[0m 122.815 ms - -[0m
+[2026-06-11 04:01:30] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.665 ms - -[0m
+[2026-06-11 04:01:30] [32minfo[39m: [0mGET /api/postas [36m304[0m 3.056 ms - -[0m
+[2026-06-11 04:01:30] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 142.783 ms - -[0m
+[2026-06-11 04:01:30] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 121.464 ms - -[0m
+[2026-06-11 04:01:30] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 115.475 ms - -[0m
+[2026-06-11 04:01:30] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 3.460 ms - -[0m
+[2026-06-11 04:01:33] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.715 ms - -[0m
+[2026-06-11 04:01:33] [32minfo[39m: [0mGET /api/programas [32m200[0m 6.037 ms - -[0m
+[2026-06-11 04:01:34] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.308 ms - -[0m
+[2026-06-11 04:01:34] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.045 ms - -[0m
+[2026-06-11 04:01:34] [32minfo[39m: [0mGET /api/alertas [33m404[0m 0.129 ms - 66[0m
+[2026-06-11 04:01:34] [32minfo[39m: [0mGET /api/alertas [33m404[0m 0.078 ms - 66[0m
+[2026-06-11 04:01:35] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.823 ms - -[0m
+[2026-06-11 04:01:35] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.632 ms - -[0m
+[2026-06-11 04:01:35] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.740 ms - -[0m
+[2026-06-11 04:01:35] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.633 ms - -[0m
+[2026-06-11 04:01:37] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.710 ms - -[0m
+[2026-06-11 04:01:37] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.787 ms - -[0m
+[2026-06-11 04:01:40] [32minfo[39m: [0mGET /api/horarios [36m304[0m 1.343 ms - -[0m
+[2026-06-11 04:01:40] [32minfo[39m: [0mGET /api/horarios [32m200[0m 0.553 ms - -[0m
+[2026-06-11 04:01:40] [32minfo[39m: [0mGET /api/alertas [33m404[0m 0.103 ms - 66[0m
+[2026-06-11 04:01:40] [32minfo[39m: [0mGET /api/alertas [33m404[0m 0.083 ms - 66[0m
+[2026-06-11 04:01:41] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.817 ms - 351[0m
+[2026-06-11 04:01:41] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.742 ms - -[0m
+[2026-06-11 04:01:41] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.538 ms - -[0m
+[2026-06-11 04:01:41] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.517 ms - -[0m
+[2026-06-11 04:01:42] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.519 ms - -[0m
+[2026-06-11 04:01:42] [32minfo[39m: [0mGET /api/postas [36m304[0m 1.980 ms - -[0m
+[2026-06-11 04:01:42] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 2.827 ms - -[0m
+[2026-06-11 04:01:42] [32minfo[39m: [0mGET /api/postas [32m200[0m 1.554 ms - -[0m
+[2026-06-11 04:01:42] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 2.119 ms - -[0m
+[2026-06-11 04:01:42] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 3.349 ms - 350[0m
+[2026-06-11 04:02:16] [32minfo[39m: [0mGET /api/alertas [33m404[0m 0.162 ms - 66[0m
+[2026-06-11 04:02:16] [32minfo[39m: [0mGET /api/alertas [33m404[0m 0.199 ms - 66[0m
+[2026-06-11 04:07:03] [32minfo[39m: [0mPOST /api/alertas [33m404[0m 0.297 ms - 67[0m
+[2026-06-11 04:07:16] [32minfo[39m: [0mPOST /api/alertas [33m404[0m 0.103 ms - 67[0m
+[2026-06-11 04:07:20] [32minfo[39m: [0mPOST /api/alertas [33m404[0m 0.198 ms - 67[0m
+[2026-06-11 04:07:36] [32minfo[39m: [0mPOST /api/alertas [33m404[0m 0.086 ms - 67[0m
+[2026-06-11 04:10:45] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 04:10:45] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 04:10:45] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 04:10:45] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 14:39:31] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 14:39:31] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 14:39:31] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 14:39:31] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 14:39:43] [32minfo[39m: [0mGET /api/alertas/activas [33m404[0m 2.038 ms - 74[0m
+[2026-06-11 14:39:43] [32minfo[39m: [0mGET /api/alertas/activas [33m404[0m 0.338 ms - 74[0m
+[2026-06-11 14:39:43] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 107.729 ms - -[0m
+[2026-06-11 14:39:43] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 113.209 ms - -[0m
+[2026-06-11 14:40:07] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 102.637 ms - 405[0m
+[2026-06-11 14:40:07] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.294 ms - -[0m
+[2026-06-11 14:40:07] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 9.638 ms - -[0m
+[2026-06-11 14:40:07] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 11.867 ms - 350[0m
+[2026-06-11 14:40:07] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 4.345 ms - -[0m
+[2026-06-11 14:40:07] [32minfo[39m: [0mGET /api/postas [36m304[0m 36.813 ms - -[0m
+[2026-06-11 14:40:07] [32minfo[39m: [0mGET /api/postas [32m200[0m 39.064 ms - -[0m
+[2026-06-11 14:40:09] [32minfo[39m: [0mGET /api/programas [36m304[0m 2.869 ms - -[0m
+[2026-06-11 14:40:09] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.910 ms - -[0m
+[2026-06-11 14:40:09] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 3.158 ms - 351[0m
+[2026-06-11 14:40:09] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 3.429 ms - -[0m
+[2026-06-11 14:40:10] [32minfo[39m: [0mGET /api/alertas [33m404[0m 0.122 ms - 66[0m
+[2026-06-11 14:40:10] [32minfo[39m: [0mGET /api/alertas [33m404[0m 0.198 ms - 66[0m
+[2026-06-11 14:45:07] [32minfo[39m: [0mPOST /api/alertas [33m404[0m 0.156 ms - 67[0m
+[2026-06-11 15:11:55] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 15:11:55] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 15:11:55] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 15:11:55] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 15:25:52] [32minfo[39m: [0mPOST /api/alertas [33m404[0m 2.114 ms - 67[0m
+[2026-06-11 15:26:54] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 15:26:54] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 15:26:54] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 15:26:54] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 15:34:44] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 15:34:44] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 15:34:44] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 15:34:44] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 15:34:53] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 15:34:53] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 15:34:53] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 15:34:53] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 15:35:03] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 15:35:03] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 15:35:03] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 15:35:03] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 15:35:16] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 15:35:16] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 15:35:16] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 15:35:16] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 15:35:24] [32minfo[39m: [0mPOST /api/alertas [32m201[0m 455.421 ms - 348[0m
+[2026-06-11 15:35:24] [32minfo[39m: [0mGET /api/alertas [32m200[0m 3.485 ms - 350[0m
+[2026-06-11 15:35:29] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 5.103 ms - 350[0m
+[2026-06-11 15:35:29] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 3.336 ms - 350[0m
+[2026-06-11 15:35:29] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 38.764 ms - -[0m
+[2026-06-11 15:35:29] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 38.296 ms - -[0m
+[2026-06-11 16:07:36] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 16:07:36] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 16:07:36] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 16:07:36] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 16:07:37] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 16:07:37] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 16:07:37] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 16:07:37] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 16:08:13] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 16:08:13] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 16:08:13] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 16:08:13] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 16:08:14] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 16:08:14] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 16:08:14] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 16:08:14] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 16:08:35] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 16:08:35] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 16:08:35] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 16:08:35] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 16:08:49] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 16:08:49] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 16:08:49] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 16:08:49] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 16:08:58] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 16:08:58] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 16:08:58] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 16:08:58] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 16:21:48] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 66.361 ms - 350[0m
+[2026-06-11 16:21:48] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 62.192 ms - -[0m
+[2026-06-11 16:21:48] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 65.113 ms - -[0m
+[2026-06-11 16:21:48] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 79.530 ms - 350[0m
+[2026-06-11 16:21:50] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 97.277 ms - 405[0m
+[2026-06-11 16:21:51] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 4.445 ms - -[0m
+[2026-06-11 16:21:51] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.770 ms - -[0m
+[2026-06-11 16:21:51] [32minfo[39m: [0mGET /api/postas [36m304[0m 5.999 ms - -[0m
+[2026-06-11 16:21:51] [32minfo[39m: [0mGET /api/postas [32m200[0m 6.912 ms - -[0m
+[2026-06-11 16:21:51] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 11.382 ms - 350[0m
+[2026-06-11 16:21:51] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 2.218 ms - -[0m
+[2026-06-11 16:22:33] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 2.310 ms - 350[0m
+[2026-06-11 16:22:33] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 43.589 ms - -[0m
+[2026-06-11 16:22:33] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 47.303 ms - -[0m
+[2026-06-11 16:22:33] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 142.242 ms - -[0m
+[2026-06-11 16:40:22] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.903 ms - -[0m
+[2026-06-11 16:40:22] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 38.439 ms - -[0m
+[2026-06-11 16:40:22] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 36.935 ms - 350[0m
+[2026-06-11 16:40:22] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 36.939 ms - -[0m
+[2026-06-11 16:40:36] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 2.538 ms - -[0m
+[2026-06-11 16:40:36] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 3.205 ms - 350[0m
+[2026-06-11 16:40:36] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.766 ms - -[0m
+[2026-06-11 16:40:36] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 3.465 ms - -[0m
+[2026-06-11 16:45:24] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 73.850 ms - 350[0m
+[2026-06-11 16:45:24] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 73.810 ms - -[0m
+[2026-06-11 16:45:24] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 78.973 ms - -[0m
+[2026-06-11 16:45:24] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 79.356 ms - -[0m
+[2026-06-11 17:08:16] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.625 ms - -[0m
+[2026-06-11 17:08:16] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 37.594 ms - -[0m
+[2026-06-11 17:08:16] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 51.489 ms - 350[0m
+[2026-06-11 17:08:16] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 49.503 ms - -[0m
+[2026-06-11 17:08:33] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 2.254 ms - -[0m
+[2026-06-11 17:08:33] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 4.729 ms - -[0m
+[2026-06-11 17:08:33] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 1.889 ms - 350[0m
+[2026-06-11 17:08:33] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 2.860 ms - -[0m
+[2026-06-11 17:12:05] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 1.935 ms - 350[0m
+[2026-06-11 17:12:05] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 41.759 ms - -[0m
+[2026-06-11 17:12:05] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 39.819 ms - -[0m
+[2026-06-11 17:12:05] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 47.746 ms - -[0m
+[2026-06-11 17:12:16] [32minfo[39m: [0mGET /api/alertas [32m200[0m 4.038 ms - 350[0m
+[2026-06-11 17:12:16] [32minfo[39m: [0mGET /api/alertas [32m200[0m 4.034 ms - 350[0m
+[2026-06-11 17:14:06] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 3.030 ms - -[0m
+[2026-06-11 17:14:06] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 2.422 ms - 350[0m
+[2026-06-11 17:14:06] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 5.245 ms - -[0m
+[2026-06-11 17:14:06] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 142.662 ms - -[0m
+[2026-06-11 17:24:43] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 46.394 ms - -[0m
+[2026-06-11 17:24:43] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 61.227 ms - -[0m
+[2026-06-11 17:24:43] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 65.483 ms - 350[0m
+[2026-06-11 17:24:43] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 74.670 ms - -[0m
+[2026-06-11 17:25:06] [32minfo[39m: [0mGET /api/alertas [32m200[0m 2.245 ms - 350[0m
+[2026-06-11 17:25:06] [32minfo[39m: [0mGET /api/alertas [32m200[0m 3.357 ms - 350[0m
+[2026-06-11 17:25:16] [32minfo[39m: [0mPOST /api/alertas [32m201[0m 6.038 ms - 326[0m
+[2026-06-11 17:25:16] [32minfo[39m: [0mGET /api/alertas [32m200[0m 1.408 ms - 653[0m
+[2026-06-11 17:25:21] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 46.320 ms - 653[0m
+[2026-06-11 17:25:21] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 46.462 ms - 653[0m
+[2026-06-11 17:25:21] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 51.002 ms - -[0m
+[2026-06-11 17:25:21] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 54.556 ms - -[0m
+[2026-06-11 17:34:40] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 17:34:40] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 17:34:40] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 17:34:40] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 17:35:00] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 17:35:00] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 17:35:00] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 17:35:00] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 17:35:08] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 48.695 ms - 679[0m
+[2026-06-11 17:35:08] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 57.314 ms - -[0m
+[2026-06-11 17:35:08] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 57.623 ms - 679[0m
+[2026-06-11 17:35:08] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 58.381 ms - -[0m
+[2026-06-11 17:35:17] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 90.631 ms - 405[0m
+[2026-06-11 17:35:18] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.019 ms - -[0m
+[2026-06-11 17:35:18] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 3.775 ms - -[0m
+[2026-06-11 17:35:18] [32minfo[39m: [0mGET /api/postas [36m304[0m 5.236 ms - -[0m
+[2026-06-11 17:35:18] [32minfo[39m: [0mGET /api/postas [32m200[0m 5.514 ms - -[0m
+[2026-06-11 17:35:18] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 12.735 ms - 350[0m
+[2026-06-11 17:35:18] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 14.525 ms - -[0m
+[2026-06-11 17:35:19] [32minfo[39m: [0mGET /api/alertas [32m200[0m 2.414 ms - 679[0m
+[2026-06-11 17:35:19] [32minfo[39m: [0mGET /api/alertas [32m200[0m 1.446 ms - 679[0m
+[2026-06-11 17:35:30] [31merror[39m: Error al actualizar alerta: invalid input syntax for type timestamp: ""
+error: invalid input syntax for type timestamp: ""
+    at C:\Proyectos\cesfam-vallemar\node_modules\.pnpm\pg-pool@3.14.0_pg@8.21.0\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async exports.updateAlerta (C:\Proyectos\cesfam-vallemar\backend\src\controllers\alertasController.js:55:20)
+[2026-06-11 17:35:30] [31merror[39m: 500 - invalid input syntax for type timestamp: ""
+[2026-06-11 17:35:30] [32minfo[39m: [0mPUT /api/alertas/35ed702e-5592-4ef1-9853-55b76c0aea7d [31m500[0m 10.600 ms - 470[0m
+[2026-06-11 17:35:36] [32minfo[39m: [0mDELETE /api/alertas/35ed702e-5592-4ef1-9853-55b76c0aea7d [32m200[0m 5.621 ms - 45[0m
+[2026-06-11 17:35:36] [32minfo[39m: [0mGET /api/alertas [32m200[0m 1.935 ms - 363[0m
+[2026-06-11 17:35:37] [32minfo[39m: [0mDELETE /api/alertas/1e25de96-a0c1-42ca-949c-d60efd651b66 [32m200[0m 1.410 ms - 45[0m
+[2026-06-11 17:35:37] [32minfo[39m: [0mGET /api/alertas [32m200[0m 1.484 ms - 26[0m
+[2026-06-11 17:35:58] [32minfo[39m: [0mPOST /api/alertas [32m201[0m 5.698 ms - 350[0m
+[2026-06-11 17:35:58] [32minfo[39m: [0mGET /api/alertas [32m200[0m 1.524 ms - 352[0m
+[2026-06-11 17:36:25] [32minfo[39m: [0mPOST /api/alertas [32m201[0m 1.971 ms - 341[0m
+[2026-06-11 17:36:25] [32minfo[39m: [0mGET /api/alertas [32m200[0m 1.267 ms - 670[0m
+[2026-06-11 17:36:37] [32minfo[39m: [0mPOST /api/alertas [32m201[0m 2.752 ms - 369[0m
+[2026-06-11 17:36:37] [32minfo[39m: [0mGET /api/alertas [32m200[0m 1.553 ms - 1016[0m
+[2026-06-11 17:36:42] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 4.918 ms - -[0m
+[2026-06-11 17:36:42] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 35.863 ms - -[0m
+[2026-06-11 17:36:42] [32minfo[39m: [0mGET /api/postas [36m304[0m 38.157 ms - -[0m
+[2026-06-11 17:36:42] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 39.732 ms - -[0m
+[2026-06-11 17:36:42] [32minfo[39m: [0mGET /api/postas [32m200[0m 46.858 ms - -[0m
+[2026-06-11 17:36:42] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 47.831 ms - 350[0m
+[2026-06-11 17:36:47] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.050 ms - -[0m
+[2026-06-11 17:36:47] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.951 ms - -[0m
+[2026-06-11 17:36:49] [32minfo[39m: [0mDELETE /api/noticias/7a413fa1-58ad-44a6-8f4b-8bad06f7ef12 [32m200[0m 6.620 ms - 46[0m
+[2026-06-11 17:36:49] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.504 ms - 71[0m
+[2026-06-11 17:36:50] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.086 ms - -[0m
+[2026-06-11 17:36:50] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 4.923 ms - -[0m
+[2026-06-11 17:36:50] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 4.463 ms - 70[0m
+[2026-06-11 17:36:50] [32minfo[39m: [0mGET /api/postas [32m200[0m 4.668 ms - -[0m
+[2026-06-11 17:36:50] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 5.875 ms - -[0m
+[2026-06-11 17:36:50] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 8.085 ms - 70[0m
+[2026-06-11 17:36:55] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.690 ms - -[0m
+[2026-06-11 17:36:55] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.782 ms - -[0m
+[2026-06-11 17:36:57] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.125 ms - -[0m
+[2026-06-11 17:36:57] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.253 ms - 71[0m
+[2026-06-11 17:36:57] [32minfo[39m: [0mGET /api/alertas [36m304[0m 1.635 ms - -[0m
+[2026-06-11 17:36:57] [32minfo[39m: [0mGET /api/alertas [36m304[0m 1.600 ms - -[0m
+[2026-06-11 17:36:58] [32minfo[39m: [0mGET /api/horarios [36m304[0m 2.547 ms - -[0m
+[2026-06-11 17:36:58] [32minfo[39m: [0mGET /api/horarios [36m304[0m 0.801 ms - -[0m
+[2026-06-11 17:36:58] [32minfo[39m: [0mGET /api/postas [36m304[0m 2.746 ms - -[0m
+[2026-06-11 17:36:58] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.770 ms - -[0m
+[2026-06-11 17:37:00] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.783 ms - -[0m
+[2026-06-11 17:37:00] [32minfo[39m: [0mGET /api/postas [32m200[0m 0.688 ms - -[0m
+[2026-06-11 17:37:00] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.046 ms - -[0m
+[2026-06-11 17:37:00] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.727 ms - -[0m
+[2026-06-11 17:37:00] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 2.051 ms - 70[0m
+[2026-06-11 17:37:00] [32minfo[39m: [0mGET /api/noticias?limit=1 [36m304[0m 4.301 ms - -[0m
+[2026-06-11 17:54:35] [32minfo[39m: [0mGET /api/programas [36m304[0m 24.406 ms - -[0m
+[2026-06-11 17:54:35] [32minfo[39m: [0mGET /api/programas [36m304[0m 0.563 ms - -[0m
+[2026-06-11 17:54:36] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 2.852 ms - -[0m
+[2026-06-11 17:54:36] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 26.576 ms - -[0m
+[2026-06-11 17:54:36] [32minfo[39m: [0mGET /api/alertas [36m304[0m 3.060 ms - -[0m
+[2026-06-11 17:54:36] [32minfo[39m: [0mGET /api/alertas [36m304[0m 1.105 ms - -[0m
+[2026-06-11 17:54:37] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.795 ms - 71[0m
+[2026-06-11 17:54:37] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.963 ms - -[0m
+[2026-06-11 18:34:11] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 18:34:11] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 18:34:11] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 18:34:11] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 19:44:51] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 72.141 ms - 70[0m
+[2026-06-11 19:44:51] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 67.156 ms - 70[0m
+[2026-06-11 19:46:40] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 27.293 ms - -[0m
+[2026-06-11 19:46:40] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 0.902 ms - -[0m
+[2026-06-11 19:46:50] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 19:46:50] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 19:46:50] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 19:46:50] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 19:46:57] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 10.241 ms - 71[0m
+[2026-06-11 19:46:57] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 46.239 ms - -[0m
+[2026-06-11 19:46:57] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 29.599 ms - 1016[0m
+[2026-06-11 19:46:57] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [36m304[0m 2.052 ms - -[0m
+[2026-06-11 19:46:57] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 1.792 ms - 70[0m
+[2026-06-11 19:46:57] [32minfo[39m: [0mGET /api/alertas [36m304[0m 14.813 ms - -[0m
+[2026-06-11 19:46:57] [32minfo[39m: [0mGET /api/alertas [36m304[0m 2.140 ms - -[0m
+[2026-06-11 19:46:57] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 59.273 ms - -[0m
+[2026-06-11 19:46:57] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 65.135 ms - 1016[0m
+[2026-06-11 19:46:57] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 66.421 ms - -[0m
+[2026-06-11 19:47:06] [32minfo[39m: [0mGET /api/programas [36m304[0m 1.081 ms - -[0m
+[2026-06-11 19:47:06] [32minfo[39m: [0mGET /api/programas [32m200[0m 2.848 ms - -[0m
+[2026-06-11 19:47:06] [32minfo[39m: [0mGET /api/alertas [36m304[0m 3.286 ms - -[0m
+[2026-06-11 19:47:06] [32minfo[39m: [0mGET /api/alertas [32m200[0m 4.187 ms - 1016[0m
+[2026-06-11 19:47:06] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 3.652 ms - -[0m
+[2026-06-11 19:47:06] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 3.468 ms - 71[0m
+[2026-06-11 19:50:49] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 6.489 ms - 70[0m
+[2026-06-11 19:50:49] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 4.625 ms - -[0m
+[2026-06-11 19:50:49] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 60.393 ms - 1016[0m
+[2026-06-11 19:50:49] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 61.585 ms - -[0m
+[2026-06-11 19:50:49] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [36m304[0m 60.680 ms - -[0m
+[2026-06-11 19:50:49] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 65.135 ms - -[0m
+[2026-06-11 19:51:23] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 29.817 ms - -[0m
+[2026-06-11 19:51:23] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 30.501 ms - -[0m
+[2026-06-11 19:51:23] [32minfo[39m: [0mGET /api/postas [36m304[0m 5.066 ms - -[0m
+[2026-06-11 19:51:23] [32minfo[39m: [0mGET /api/postas [36m304[0m 0.855 ms - -[0m
+[2026-06-11 19:51:29] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.941 ms - -[0m
+[2026-06-11 19:51:29] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [36m304[0m 3.681 ms - -[0m
+[2026-06-11 19:51:29] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 4.898 ms - 70[0m
+[2026-06-11 19:51:29] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 43.825 ms - 1016[0m
+[2026-06-11 19:51:29] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 54.826 ms - -[0m
+[2026-06-11 19:51:29] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 56.352 ms - -[0m
+[2026-06-11 20:03:26] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-11 20:03:26] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-11 20:03:26] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-11 20:03:26] [32minfo[39m: 🌍 Entorno: development
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 13.835 ms - -[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 2.617 ms - 70[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 4.422 ms - -[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.470 ms - -[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.878 ms - -[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 2.482 ms - -[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.144 ms - -[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 1.664 ms - 1016[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/alertas [36m304[0m 62.406 ms - -[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.884 ms - -[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 62.518 ms - 1016[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/alertas [36m304[0m 65.298 ms - -[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [36m304[0m 5.523 ms - -[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 67.825 ms - 70[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 9.762 ms - 70[0m
+[2026-06-11 20:03:27] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 72.116 ms - 1016[0m
+[2026-06-11 20:11:02] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 37.288 ms - 649[0m
+[2026-06-11 20:11:02] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 3.904 ms - 696[0m
+[2026-06-11 20:11:11] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 4.347 ms - 695[0m
+[2026-06-11 20:11:11] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 54.511 ms - -[0m
+[2026-06-11 20:11:11] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 50.266 ms - 1016[0m
+[2026-06-11 20:11:11] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 47.779 ms - -[0m
+[2026-06-11 20:11:11] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 50.145 ms - -[0m
+[2026-06-11 20:11:11] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 48.332 ms - 695[0m
+[2026-06-11 20:11:58] [32minfo[39m: [0mPUT /api/noticias/4631e5d5-47d7-4a19-b35b-c737f82c05b9 [32m200[0m 32.280 ms - 693[0m
+[2026-06-11 20:11:58] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.260 ms - 740[0m
+[2026-06-11 20:12:03] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 5.046 ms - -[0m
+[2026-06-11 20:12:03] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 2.314 ms - 1016[0m
+[2026-06-11 20:12:03] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 39.876 ms - -[0m
+[2026-06-11 20:12:03] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 54.179 ms - -[0m
+[2026-06-11 20:12:03] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 53.276 ms - 739[0m
+[2026-06-11 20:12:03] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 56.177 ms - 739[0m
+[2026-06-11 20:12:29] [32minfo[39m: [0mPUT /api/noticias/4631e5d5-47d7-4a19-b35b-c737f82c05b9 [32m200[0m 4.322 ms - 693[0m
+[2026-06-11 20:12:29] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.973 ms - 740[0m
+[2026-06-11 20:12:33] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 1.381 ms - -[0m
+[2026-06-11 20:12:33] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 3.869 ms - -[0m
+[2026-06-11 20:12:33] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 4.152 ms - 1016[0m
+[2026-06-11 20:12:33] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.384 ms - -[0m
+[2026-06-11 20:12:33] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 9.834 ms - 739[0m
+[2026-06-11 20:12:33] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 8.679 ms - 739[0m
+[2026-06-11 20:13:03] [32minfo[39m: [0mPUT /api/noticias/4631e5d5-47d7-4a19-b35b-c737f82c05b9 [32m200[0m 3.230 ms - 693[0m
+[2026-06-11 20:13:03] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.134 ms - 740[0m
+[2026-06-11 20:13:07] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.437 ms - -[0m
+[2026-06-11 20:13:07] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 2.035 ms - -[0m
+[2026-06-11 20:13:08] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 40.868 ms - -[0m
+[2026-06-11 20:13:08] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 51.316 ms - 739[0m
+[2026-06-11 20:13:08] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 50.507 ms - 739[0m
+[2026-06-11 20:13:08] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 54.947 ms - 1016[0m
+[2026-06-11 20:14:13] [32minfo[39m: [0mPUT /api/noticias/4631e5d5-47d7-4a19-b35b-c737f82c05b9 [32m200[0m 27.098 ms - 693[0m
+[2026-06-11 20:14:13] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.320 ms - 740[0m
+[2026-06-11 20:14:17] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.009 ms - -[0m
+[2026-06-11 20:14:17] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.093 ms - -[0m
+[2026-06-11 20:14:19] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 2.967 ms - -[0m
+[2026-06-11 20:14:19] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 1.499 ms - 739[0m
+[2026-06-11 20:14:19] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 48.451 ms - -[0m
+[2026-06-11 20:14:19] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 48.363 ms - -[0m
+[2026-06-11 20:14:19] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 53.870 ms - 1016[0m
+[2026-06-11 20:14:19] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 55.081 ms - 739[0m
+[2026-06-11 20:14:43] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 3.860 ms - 649[0m
+[2026-06-11 20:14:43] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.157 ms - -[0m
+[2026-06-11 20:14:55] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 4.575 ms - -[0m
+[2026-06-11 20:14:55] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 2.447 ms - -[0m
+[2026-06-11 20:14:55] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 37.007 ms - -[0m
+[2026-06-11 20:14:55] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 49.341 ms - -[0m
+[2026-06-11 20:14:55] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 51.539 ms - -[0m
+[2026-06-11 20:14:55] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 55.568 ms - 1016[0m
+[2026-06-12 03:06:40] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:06:40] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:06:40] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:06:40] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:06:40] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:06:40] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:06:40] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:06:40] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:09:52] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:09:52] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:09:52] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:09:52] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:10:32] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:10:32] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:10:32] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:10:32] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:10:50] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:10:50] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:10:50] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:10:50] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:11:10] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:11:10] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:11:10] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:11:10] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:11:24] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:11:24] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:11:24] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:11:24] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:12:09] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:12:09] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:12:09] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:12:09] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:14:36] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:14:36] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:14:36] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:14:36] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:15:24] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:15:24] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:15:24] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:15:24] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:26:20] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 52.552 ms - -[0m
+[2026-06-12 03:26:20] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 57.027 ms - -[0m
+[2026-06-12 03:26:20] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 3.733 ms - 1016[0m
+[2026-06-12 03:26:20] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 6.237 ms - -[0m
+[2026-06-12 03:26:20] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 66.649 ms - -[0m
+[2026-06-12 03:26:20] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 68.351 ms - -[0m
+[2026-06-12 03:26:24] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 78.625 ms - 405[0m
+[2026-06-12 03:26:25] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.653 ms - -[0m
+[2026-06-12 03:26:25] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.788 ms - -[0m
+[2026-06-12 03:26:25] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 1.236 ms - 695[0m
+[2026-06-12 03:26:25] [32minfo[39m: [0mGET /api/postas [36m304[0m 3.029 ms - -[0m
+[2026-06-12 03:26:25] [32minfo[39m: [0mGET /api/postas [32m200[0m 5.290 ms - -[0m
+[2026-06-12 03:26:25] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 4.601 ms - 695[0m
+[2026-06-12 03:26:26] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.208 ms - -[0m
+[2026-06-12 03:26:26] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.130 ms - -[0m
+[2026-06-12 03:26:29] [32minfo[39m: [0mDELETE /api/noticias/0d0582ae-5a92-43e9-98d3-166e9490b3a3 [32m200[0m 8.692 ms - 46[0m
+[2026-06-12 03:26:29] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.913 ms - -[0m
+[2026-06-12 03:26:30] [32minfo[39m: [0mDELETE /api/noticias/4631e5d5-47d7-4a19-b35b-c737f82c05b9 [32m200[0m 1.225 ms - 46[0m
+[2026-06-12 03:26:30] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.900 ms - -[0m
+[2026-06-12 03:26:32] [32minfo[39m: [0mDELETE /api/noticias/7a413fa1-58ad-44a6-8f4b-8bad06f7ef12 [32m200[0m 1.166 ms - 46[0m
+[2026-06-12 03:26:32] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.144 ms - 931[0m
+[2026-06-12 03:26:34] [32minfo[39m: [0mDELETE /api/noticias/4fdf81d5-3083-4c8b-b832-7b3044282181 [32m200[0m 1.186 ms - 46[0m
+[2026-06-12 03:26:34] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.872 ms - 652[0m
+[2026-06-12 03:26:35] [32minfo[39m: [0mDELETE /api/noticias/8493ead1-22cf-4ebe-be63-2a7808033ec7 [32m200[0m 1.321 ms - 46[0m
+[2026-06-12 03:26:35] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.759 ms - 349[0m
+[2026-06-12 03:26:37] [32minfo[39m: [0mDELETE /api/noticias/2c1323cb-aeeb-406f-b04a-08652bf83757 [32m200[0m 1.661 ms - 46[0m
+[2026-06-12 03:26:37] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.720 ms - 71[0m
+[2026-06-12 03:27:24] [31merror[39m: 500 - cloud_name is disabled
+[2026-06-12 03:27:24] [32minfo[39m: [0mPOST /api/noticias [31m500[0m 982.319 ms - 52[0m
+[2026-06-12 03:29:14] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:29:14] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:29:14] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:29:14] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:29:17] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:29:17] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:29:17] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:29:17] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:30:16] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:30:16] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:30:16] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:30:16] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:30:34] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:30:34] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:30:34] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:30:34] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:30:42] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 19.768 ms - 667[0m
+[2026-06-12 03:30:42] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 3.122 ms - 714[0m
+[2026-06-12 03:30:47] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 6.438 ms - -[0m
+[2026-06-12 03:30:47] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 3.880 ms - 1016[0m
+[2026-06-12 03:30:47] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 2.796 ms - 713[0m
+[2026-06-12 03:30:47] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 43.125 ms - -[0m
+[2026-06-12 03:30:47] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 43.885 ms - -[0m
+[2026-06-12 03:30:47] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 44.159 ms - -[0m
+[2026-06-12 03:30:47] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 41.475 ms - 713[0m
+[2026-06-12 03:30:47] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 134.069 ms - -[0m
+[2026-06-12 03:31:12] [32minfo[39m: [0mDELETE /api/noticias/671788d6-7b43-4a6a-ae56-e20b85228ec6 [32m200[0m 6.458 ms - 46[0m
+[2026-06-12 03:31:12] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.271 ms - 71[0m
+[2026-06-12 03:31:27] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 3.125 ms - 667[0m
+[2026-06-12 03:31:27] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.127 ms - 714[0m
+[2026-06-12 03:31:31] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 2.135 ms - -[0m
+[2026-06-12 03:31:31] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 4.802 ms - 713[0m
+[2026-06-12 03:31:31] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 1.697 ms - 713[0m
+[2026-06-12 03:31:31] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 37.980 ms - -[0m
+[2026-06-12 03:31:31] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 42.377 ms - -[0m
+[2026-06-12 03:31:31] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 43.356 ms - 1016[0m
+[2026-06-12 03:31:31] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 46.081 ms - -[0m
+[2026-06-12 03:31:31] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 43.401 ms - -[0m
+[2026-06-12 03:35:58] [32minfo[39m: [0mDELETE /api/noticias/9cea7c2a-2d40-40db-9c4a-455f3fdfeb38 [32m200[0m 29.465 ms - 46[0m
+[2026-06-12 03:35:58] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.328 ms - 71[0m
+[2026-06-12 03:36:13] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 2.942 ms - 667[0m
+[2026-06-12 03:36:13] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.786 ms - 714[0m
+[2026-06-12 03:36:15] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.284 ms - -[0m
+[2026-06-12 03:36:15] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 24.180 ms - -[0m
+[2026-06-12 03:36:16] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.687 ms - -[0m
+[2026-06-12 03:36:16] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.712 ms - -[0m
+[2026-06-12 03:36:16] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 3.319 ms - -[0m
+[2026-06-12 03:36:16] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 3.797 ms - -[0m
+[2026-06-12 03:36:16] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 30.355 ms - -[0m
+[2026-06-12 03:36:16] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 34.775 ms - 713[0m
+[2026-06-12 03:36:16] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 34.703 ms - 713[0m
+[2026-06-12 03:36:16] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 129.483 ms - 1016[0m
+[2026-06-12 03:36:22] [32minfo[39m: [0mGET /favicon.ico [33m404[0m 0.184 ms - 66[0m
+[2026-06-12 03:36:32] [32minfo[39m: [0mPUT /api/noticias/06c12f2c-bef7-4d60-bebe-4414498ec2cc [32m200[0m 6.725 ms - 689[0m
+[2026-06-12 03:36:32] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.936 ms - 736[0m
+[2026-06-12 03:36:35] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 1.783 ms - 1016[0m
+[2026-06-12 03:36:35] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 2.079 ms - -[0m
+[2026-06-12 03:36:35] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 1.949 ms - -[0m
+[2026-06-12 03:36:35] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 1.736 ms - -[0m
+[2026-06-12 03:36:35] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 4.594 ms - 735[0m
+[2026-06-12 03:36:35] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.626 ms - -[0m
+[2026-06-12 03:36:35] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 3.390 ms - -[0m
+[2026-06-12 03:36:35] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 4.384 ms - 735[0m
+[2026-06-12 03:37:15] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:37:16] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:37:16] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:37:16] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 03:37:16] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 6.784 ms - 735[0m
+[2026-06-12 03:37:16] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 25.320 ms - -[0m
+[2026-06-12 03:37:26] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.345 ms - 736[0m
+[2026-06-12 03:37:26] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 4.129 ms - -[0m
+[2026-06-12 03:37:28] [32minfo[39m: [0mDELETE /api/noticias/06c12f2c-bef7-4d60-bebe-4414498ec2cc [32m200[0m 5.230 ms - 46[0m
+[2026-06-12 03:37:28] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.860 ms - 71[0m
+[2026-06-12 03:37:31] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 3.175 ms - -[0m
+[2026-06-12 03:37:31] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 2.280 ms - -[0m
+[2026-06-12 03:37:31] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 3.466 ms - -[0m
+[2026-06-12 03:37:31] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 5.434 ms - 70[0m
+[2026-06-12 03:37:31] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 3.358 ms - 70[0m
+[2026-06-12 03:37:31] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 37.369 ms - 1016[0m
+[2026-06-12 03:37:31] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 38.215 ms - -[0m
+[2026-06-12 03:37:31] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 38.213 ms - -[0m
+[2026-06-12 03:38:06] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 31.063 ms - 657[0m
+[2026-06-12 03:38:06] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 2.466 ms - 704[0m
+[2026-06-12 03:38:11] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.751 ms - -[0m
+[2026-06-12 03:38:11] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.652 ms - -[0m
+[2026-06-12 03:38:12] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 0.678 ms - -[0m
+[2026-06-12 03:38:12] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 0.820 ms - -[0m
+[2026-06-12 03:38:12] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 2.240 ms - -[0m
+[2026-06-12 03:38:12] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 1.954 ms - -[0m
+[2026-06-12 03:38:12] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 3.158 ms - 703[0m
+[2026-06-12 03:38:12] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 36.132 ms - -[0m
+[2026-06-12 03:38:12] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 35.414 ms - 1016[0m
+[2026-06-12 03:38:12] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 39.284 ms - 703[0m
+[2026-06-12 03:39:32] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 03:39:32] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 03:39:32] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 03:39:32] [32minfo[39m: 🌍 Entorno: development
+[2026-06-12 18:59:11] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-12 18:59:11] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-12 18:59:11] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-12 18:59:11] [32minfo[39m: 🌍 Entorno: development
+[2026-06-13 18:47:56] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-13 18:47:56] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-13 18:47:56] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-13 18:47:56] [32minfo[39m: 🌍 Entorno: development
+[2026-06-13 18:49:48] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 96.578 ms - -[0m
+[2026-06-13 18:49:48] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 95.194 ms - 1016[0m
+[2026-06-13 18:49:48] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 103.202 ms - -[0m
+[2026-06-13 18:49:48] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 1.625 ms - -[0m
+[2026-06-13 18:49:48] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 113.740 ms - 703[0m
+[2026-06-13 18:49:48] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 112.290 ms - 703[0m
+[2026-06-13 18:49:48] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 2.802 ms - -[0m
+[2026-06-13 18:49:48] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 98.582 ms - -[0m
+[2026-06-13 19:04:27] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-13 19:04:27] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-13 19:04:27] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-13 19:04:27] [32minfo[39m: 🌍 Entorno: development
+[2026-06-13 19:07:37] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 35.837 ms - -[0m
+[2026-06-13 19:07:37] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [36m304[0m 5.955 ms - -[0m
+[2026-06-13 19:07:37] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 39.410 ms - -[0m
+[2026-06-13 19:07:37] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 5.358 ms - 703[0m
+[2026-06-13 19:07:37] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 43.462 ms - -[0m
+[2026-06-13 19:07:37] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 43.033 ms - -[0m
+[2026-06-13 19:07:37] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 48.373 ms - 1016[0m
+[2026-06-13 19:07:37] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 48.990 ms - -[0m
+[2026-06-13 19:08:45] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 37.982 ms - -[0m
+[2026-06-13 19:08:45] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 2.710 ms - -[0m
+[2026-06-13 19:08:45] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 43.806 ms - -[0m
+[2026-06-13 19:08:45] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 46.855 ms - -[0m
+[2026-06-13 19:08:45] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 6.349 ms - 703[0m
+[2026-06-13 19:08:45] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 49.846 ms - 1016[0m
+[2026-06-13 19:08:45] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 52.200 ms - -[0m
+[2026-06-13 19:08:45] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [36m304[0m 52.746 ms - -[0m
+[2026-06-13 19:08:50] [32minfo[39m: [0mPOST /api/auth/login [32m200[0m 81.754 ms - 405[0m
+[2026-06-13 19:08:50] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 2.508 ms - -[0m
+[2026-06-13 19:08:50] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 1.163 ms - -[0m
+[2026-06-13 19:08:50] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 0.945 ms - 703[0m
+[2026-06-13 19:08:50] [32minfo[39m: [0mGET /api/noticias?limit=1 [32m200[0m 3.563 ms - 703[0m
+[2026-06-13 19:08:50] [32minfo[39m: [0mGET /api/postas [36m304[0m 6.907 ms - -[0m
+[2026-06-13 19:08:50] [32minfo[39m: [0mGET /api/postas [32m200[0m 6.923 ms - -[0m
+[2026-06-13 19:08:58] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 0.837 ms - 704[0m
+[2026-06-13 19:08:58] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 2.296 ms - 704[0m
+[2026-06-13 19:09:06] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 1.597 ms - -[0m
+[2026-06-13 19:09:06] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 2.708 ms - -[0m
+[2026-06-13 19:09:06] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 3.478 ms - -[0m
+[2026-06-13 19:09:06] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 2.369 ms - 1016[0m
+[2026-06-13 19:09:06] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 1.961 ms - -[0m
+[2026-06-13 19:09:06] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [36m304[0m 5.288 ms - -[0m
+[2026-06-13 19:09:06] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 2.550 ms - 703[0m
+[2026-06-13 19:09:06] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 4.108 ms - -[0m
+[2026-06-13 19:09:16] [32minfo[39m: [0mDELETE /api/noticias/bb37ec1a-c04a-43bf-9911-913bf926653f [32m200[0m 15.093 ms - 46[0m
+[2026-06-13 19:09:16] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 1.605 ms - 71[0m
+[2026-06-13 19:10:06] [32minfo[39m: [0mPOST /api/noticias [32m201[0m 41.682 ms - 657[0m
+[2026-06-13 19:10:06] [32minfo[39m: [0mGET /api/noticias?limit=50 [32m200[0m 2.317 ms - 704[0m
+[2026-06-13 19:10:10] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 2.649 ms - -[0m
+[2026-06-13 19:10:10] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 3.286 ms - 1016[0m
+[2026-06-13 19:10:10] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 2.653 ms - 703[0m
+[2026-06-13 19:10:10] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 35.875 ms - -[0m
+[2026-06-13 19:10:10] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 38.157 ms - -[0m
+[2026-06-13 19:10:10] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 43.553 ms - -[0m
+[2026-06-13 19:10:10] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 47.110 ms - -[0m
+[2026-06-13 19:10:10] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 45.354 ms - 703[0m
+[2026-06-13 19:26:07] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 65.304 ms - -[0m
+[2026-06-13 19:26:07] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.426 ms - -[0m
+[2026-06-13 19:26:07] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 3.819 ms - -[0m
+[2026-06-13 19:26:07] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 4.561 ms - -[0m
+[2026-06-13 19:26:07] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 4.587 ms - 703[0m
+[2026-06-13 19:26:07] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 43.579 ms - -[0m
+[2026-06-13 19:26:07] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 56.012 ms - 1016[0m
+[2026-06-13 19:26:07] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 60.305 ms - -[0m
+[2026-06-13 19:26:07] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 61.405 ms - -[0m
+[2026-06-13 19:26:07] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [36m304[0m 67.529 ms - -[0m
+[2026-06-13 19:30:49] [32minfo[39m: [0mGET /uploads/noticias/noticia-1781249886807-945365137.jpg [33m404[0m 0.641 ms - 107[0m
+[2026-06-13 19:30:49] [32minfo[39m: [0mGET /favicon.ico [33m404[0m 0.152 ms - 66[0m
+[2026-06-13 19:35:09] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-13 19:35:09] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-13 19:35:09] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-13 19:35:09] [32minfo[39m: 🌍 Entorno: development
+[2026-06-13 19:35:11] [32minfo[39m: [0mGET /uploads/noticias/noticia-1781249886807-945365137.jpg [33m404[0m 1.761 ms - 107[0m
+[2026-06-13 19:35:11] [32minfo[39m: [0mGET /favicon.ico [33m404[0m 0.424 ms - 66[0m
+[2026-06-13 19:35:24] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-13 19:35:24] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-13 19:35:24] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-13 19:35:24] [32minfo[39m: 🌍 Entorno: development
+[2026-06-13 19:35:24] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 16.807 ms - -[0m
+[2026-06-13 19:35:24] [32minfo[39m: [0mGET /api/noticias?limit=50 [36m304[0m 1.731 ms - -[0m
+[2026-06-13 19:36:43] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 67.487 ms - -[0m
+[2026-06-13 19:36:43] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 71.607 ms - -[0m
+[2026-06-13 19:36:43] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 73.658 ms - -[0m
+[2026-06-13 19:36:43] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 69.203 ms - -[0m
+[2026-06-13 19:36:43] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 7.583 ms - -[0m
+[2026-06-13 19:36:43] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 8.526 ms - 703[0m
+[2026-06-13 19:36:43] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 87.057 ms - 1016[0m
+[2026-06-13 19:36:43] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [36m304[0m 91.519 ms - -[0m

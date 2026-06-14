@@ -1,0 +1,23 @@
+[2026-06-02 16:48:32] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-02 16:51:57] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 18:21:21] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 18:30:08] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 18:30:15] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 18:30:55] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 18:36:10] [31merror[39m: ❌ Error al iniciar el servidor:
+[2026-06-03 21:22:04] [31merror[39m: 401 - Credenciales inválidas
+[2026-06-03 21:22:11] [31merror[39m: 401 - Credenciales inválidas
+[2026-06-03 21:41:06] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-03 21:44:23] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-03 22:46:18] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-03 22:49:42] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-03 22:49:48] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-04 02:22:10] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-04 20:01:16] [31merror[39m: 400 - Expected property name or '}' in JSON at position 1 (line 1 column 2)
+[2026-06-11 17:35:30] [31merror[39m: Error al actualizar alerta: invalid input syntax for type timestamp: ""
+error: invalid input syntax for type timestamp: ""
+    at C:\Proyectos\cesfam-vallemar\node_modules\.pnpm\pg-pool@3.14.0_pg@8.21.0\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async exports.updateAlerta (C:\Proyectos\cesfam-vallemar\backend\src\controllers\alertasController.js:55:20)
+[2026-06-11 17:35:30] [31merror[39m: 500 - invalid input syntax for type timestamp: ""
+[2026-06-12 03:27:24] [31merror[39m: 500 - cloud_name is disabled
