@@ -2606,3 +2606,18 @@ error: invalid input syntax for type timestamp: ""
 [2026-06-15 02:53:29] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
 [2026-06-15 02:53:29] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
 [2026-06-15 02:53:29] [32minfo[39m: 🌍 Entorno: development
+[2026-06-15 02:54:41] [32minfo[39m: ✅ Base de datos conectada
+[2026-06-15 02:54:41] [32minfo[39m: 🚀 Servidor corriendo en http://localhost:3000
+[2026-06-15 02:54:41] [32minfo[39m: 📋 Health check: http://localhost:3000/api/health
+[2026-06-15 02:54:41] [32minfo[39m: 🌍 Entorno: development
+[2026-06-15 02:58:30] [32minfo[39m: [0mPOST /api/pacientes/login [32m200[0m 219.620 ms - 414[0m
+[2026-06-15 02:58:31] [32minfo[39m: [0mGET /api/examenes/mis-examenes [32m200[0m 8.822 ms - 353[0m
+[2026-06-15 02:58:36] [32minfo[39m: [0mGET /api/banners/activos [36m304[0m 6.969 ms - -[0m
+[2026-06-15 02:58:36] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [32m200[0m 12.308 ms - -[0m
+[2026-06-15 02:58:36] [32minfo[39m: [0mGET /api/alertas/activas [36m304[0m 4.201 ms - -[0m
+[2026-06-15 02:58:36] [32minfo[39m: [0mGET /api/alertas/activas [32m200[0m 1.576 ms - 689[0m
+[2026-06-15 02:58:36] [32minfo[39m: [0mPOST /api/analytics/visita [32m201[0m 49.633 ms - 16[0m
+[2026-06-15 02:58:36] [32minfo[39m: [0mGET /api/banners/activos [32m200[0m 47.847 ms - -[0m
+[2026-06-15 02:58:36] [32minfo[39m: [0mGET /api/programas?activo=true [36m304[0m 52.643 ms - -[0m
+[2026-06-15 02:58:36] [32minfo[39m: [0mGET /api/noticias?limit=3&estado=publicada [36m304[0m 54.908 ms - -[0m
+[2026-06-15 02:58:36] [32minfo[39m: [0mGET /api/programas?activo=true [32m200[0m 52.242 ms - -[0m
