@@ -19,6 +19,10 @@ const noticiasRoutes = require('./routes/noticias.routes');
 const horariosRoutes = require('./routes/horarios.routes');
 const alertasRoutes = require('./routes/alertas.routes');
 const bannersRoutes = require('./routes/banners.routes');
+const analyticsRoutes = require('./routes/analytics.routes');
+const examenesRoutes = require('./routes/examenes.routes');
+const pacientesRoutes = require('./routes/pacientes.routes');
+const claveUnicaRoutes = require('./routes/claveUnica.routes');
 
 const app = express();
 
@@ -39,6 +43,7 @@ app.use(express.urlencoded({ extended: true }));
 
 // ── Servir archivos estáticos (imágenes subidas) ──────────
 app.use('/uploads', express.static(path.join(__dirname, '../uploads')));
+app.use('/uploads/examenes', express.static(path.join(__dirname, '../uploads/examenes')));
 
 // ── Logging ────────────────────────────────────────────────
 app.use(morgan('dev', {
@@ -69,6 +74,10 @@ app.use('/api/noticias', noticiasRoutes);
 app.use('/api/horarios', horariosRoutes);
 app.use('/api/alertas', alertasRoutes);
 app.use('/api/banners', bannersRoutes);
+app.use('/api/analytics', analyticsRoutes);
+app.use('/api/pacientes', pacientesRoutes);
+app.use('/api/examenes', examenesRoutes);
+app.use('/api/auth/claveunica', claveUnicaRoutes);
 
 // ── 404 (solo si ninguna ruta coincidió) ────────────────────
 app.use((req, res) => {

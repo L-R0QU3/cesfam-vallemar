@@ -21,3 +21,8 @@ error: invalid input syntax for type timestamp: ""
     at async exports.updateAlerta (C:\Proyectos\cesfam-vallemar\backend\src\controllers\alertasController.js:55:20)
 [2026-06-11 17:35:30] [31merror[39m: 500 - invalid input syntax for type timestamp: ""
 [2026-06-12 03:27:24] [31merror[39m: 500 - cloud_name is disabled
+[2026-06-14 20:50:09] [31merror[39m: 401 - Credenciales inválidas
+[2026-06-14 23:54:41] [31merror[39m: 500 - Unexpected field
+[2026-06-14 23:54:48] [31merror[39m: 500 - Unexpected field
+[2026-06-14 23:55:02] [31merror[39m: 500 - Unexpected field
+[2026-06-14 23:55:29] [31merror[39m: 500 - Unexpected field

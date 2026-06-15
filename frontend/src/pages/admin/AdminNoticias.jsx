@@ -15,11 +15,12 @@ const Modal = ({ noticia, onClose, onGuardar, dark }) => {
     contenido: noticia?.contenido ?? '',
     estado: noticia?.estado ?? 'borrador',
     categoria: noticia?.categoria ?? '',
-    imagen_url: noticia?.imagen_url ?? '',
-    imagenFile: null,
+    imagenes: noticia?.imagenes ?? [],
+    nuevasImagenes: [],
   });
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
+  const API_URL = import.meta.env.VITE_API_URL;
 
   const C = {
     card:    dark ? '#1e293b' : '#ffffff',
@@ -43,6 +44,23 @@ const Modal = ({ noticia, onClose, onGuardar, dark }) => {
     color: C.textP,
   };
 
+  const eliminarImagen = (index) => {
+    const nuevas = [...form.imagenes];
+    nuevas.splice(index, 1);
+    setForm({ ...form, imagenes: nuevas });
+  };
+
+  const handleFileChange = (e) => {
+    const files = Array.from(e.target.files);
+    const total = form.imagenes.length + form.nuevasImagenes.length + files.length;
+    if (total > 5) {
+      setError('Máximo 5 imágenes por noticia');
+      return;
+    }
+    setError('');
+    setForm({ ...form, nuevasImagenes: [...form.nuevasImagenes, ...files] });
+  };
+
   const submit = async (e) => {
     e.preventDefault();
     setSaving(true);
@@ -53,19 +71,16 @@ const Modal = ({ noticia, onClose, onGuardar, dark }) => {
       formData.append('contenido', form.contenido);
       formData.append('estado', form.estado);
       formData.append('categoria', form.categoria);
-      if (form.imagenFile) {
-        formData.append('imagen', form.imagenFile);
-      } else if (form.imagen_url && !form.imagenFile) {
-        formData.append('imagen_url_actual', form.imagen_url);
+      if (form.imagenes.length) {
+        formData.append('imagenes_existentes', JSON.stringify(form.imagenes));
+      }
+      if (form.nuevasImagenes.length) {
+        form.nuevasImagenes.forEach(file => formData.append('imagenes', file));
       }
       if (noticia?.id) {
-        await api.put(`/api/noticias/${noticia.id}`, formData, {
-          headers: { 'Content-Type': 'multipart/form-data' },
-        });
+        await api.put(`/api/noticias/${noticia.id}`, formData, { headers: { 'Content-Type': 'multipart/form-data' } });
       } else {
-        await api.post('/api/noticias', formData, {
-          headers: { 'Content-Type': 'multipart/form-data' },
-        });
+        await api.post('/api/noticias', formData, { headers: { 'Content-Type': 'multipart/form-data' } });
       }
       onGuardar();
     } catch (err) {
@@ -77,40 +92,44 @@ const Modal = ({ noticia, onClose, onGuardar, dark }) => {
 
   return (
     <div style={{ position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 50, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '16px' }}>
-      <div style={{ background: C.card, borderRadius: '20px', width: '100%', maxWidth: '520px', boxShadow: '0 25px 60px rgba(0,0,0,0.3)', overflow: 'hidden' }}>
+      <div style={{ background: C.card, borderRadius: '20px', width: '100%', maxWidth: '640px', boxShadow: '0 25px 60px rgba(0,0,0,0.3)', maxHeight: '90vh', overflow: 'auto' }}>
         <div style={{ padding: '20px 24px', borderBottom: `1px solid ${C.border}`, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <h3 style={{ margin: 0, fontSize: '16px', fontWeight: '700', color: C.textP }}>{noticia?.id ? 'Editar noticia' : 'Nueva noticia'}</h3>
           <button onClick={onClose} style={{ background: 'none', border: 'none', cursor: 'pointer', fontSize: '22px', color: C.textS }}>×</button>
         </div>
         <form onSubmit={submit} style={{ padding: '24px', display: 'flex', flexDirection: 'column', gap: '14px' }}>
-          {error && (
-            <div style={{ background: C.errorBg, border: `1px solid ${C.errorBorder}`, color: C.errorColor, padding: '10px 14px', borderRadius: '10px', fontSize: '13px' }}>
-              {error}
-            </div>
-          )}
+          {error && <div style={{ background: C.errorBg, border: `1px solid ${C.errorBorder}`, color: C.errorColor, padding: '10px 14px', borderRadius: '10px', fontSize: '13px' }}>{error}</div>}
           <div>
             <label style={{ fontSize: '13px', fontWeight: '500', color: C.textS, display: 'block', marginBottom: '6px' }}>Título *</label>
             <input required value={form.titulo} onChange={e => setForm({ ...form, titulo: e.target.value })} style={inp} placeholder="Título de la noticia" />
           </div>
           <div>
             <label style={{ fontSize: '13px', fontWeight: '500', color: C.textS, display: 'block', marginBottom: '6px' }}>Contenido *</label>
-            <textarea required rows={4} value={form.contenido} onChange={e => setForm({ ...form, contenido: e.target.value })} style={{ ...inp, resize: 'none' }} placeholder="Contenido..." />
+            <textarea required rows={5} value={form.contenido} onChange={e => setForm({ ...form, contenido: e.target.value })} style={{ ...inp, resize: 'none' }} placeholder="Contenido..." />
           </div>
+
+          {/* Imágenes */}
           <div>
-            <label style={{ fontSize: '13px', fontWeight: '500', color: C.textS, display: 'block', marginBottom: '6px' }}>Imagen (opcional)</label>
-            <input
-              type="file"
-              accept="image/jpeg,image/png,image/webp"
-              onChange={e => setForm({ ...form, imagenFile: e.target.files[0], imagen_url: '' })}
-              style={inp}
-            />
-            {form.imagen_url && !form.imagenFile && (
-              <div style={{ marginTop: '8px' }}>
-                <img src={form.imagen_url} alt="Vista previa" style={{ width: '80px', height: '50px', objectFit: 'cover', borderRadius: '6px' }} />
-                <small style={{ display: 'block', color: C.textS }}>Imagen actual</small>
-              </div>
-            )}
+            <label style={{ fontSize: '13px', fontWeight: '500', color: C.textS, display: 'block', marginBottom: '6px' }}>Imágenes (máximo 5, JPG/PNG/WEBP)</label>
+            <input type="file" accept="image/jpeg,image/png,image/webp" multiple onChange={handleFileChange} style={{ ...inp, padding: '8px' }} />
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', marginTop: '12px' }}>
+              {/* Imágenes existentes */}
+              {form.imagenes.map((img, idx) => (
+                <div key={idx} style={{ position: 'relative' }}>
+                  <img src={`${API_URL}${img}`} alt={`img-${idx}`} style={{ width: '80px', height: '80px', objectFit: 'cover', borderRadius: '8px', border: `1px solid ${C.border}` }} />
+                  <button type="button" onClick={() => eliminarImagen(idx)} style={{ position: 'absolute', top: '-8px', right: '-8px', background: '#ef4444', color: 'white', borderRadius: '50%', width: '22px', height: '22px', fontSize: '12px', cursor: 'pointer', border: 'none' }}>×</button>
+                </div>
+              ))}
+              {/* Nuevas imágenes (previsualización) */}
+              {form.nuevasImagenes.map((file, idx) => (
+                <div key={`new-${idx}`} style={{ position: 'relative' }}>
+                  <img src={URL.createObjectURL(file)} alt={`preview-${idx}`} style={{ width: '80px', height: '80px', objectFit: 'cover', borderRadius: '8px', border: `1px solid ${C.border}` }} />
+                </div>
+              ))}
+            </div>
+            <p style={{ fontSize: '11px', color: C.textS, marginTop: '6px' }}>Total: {form.imagenes.length + form.nuevasImagenes.length}/5</p>
           </div>
+
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
             <div>
               <label style={{ fontSize: '13px', fontWeight: '500', color: C.textS, display: 'block', marginBottom: '6px' }}>Estado</label>
@@ -125,6 +144,7 @@ const Modal = ({ noticia, onClose, onGuardar, dark }) => {
               <input value={form.categoria} onChange={e => setForm({ ...form, categoria: e.target.value })} style={inp} placeholder="Ej: Cardiovascular" />
             </div>
           </div>
+
           <div style={{ display: 'flex', gap: '10px', paddingTop: '4px' }}>
             <button type="button" onClick={onClose} style={{ flex: 1, padding: '11px', border: `1.5px solid ${C.border}`, borderRadius: '10px', background: 'transparent', cursor: 'pointer', fontSize: '14px', fontWeight: '500', color: C.textP }}>Cancelar</button>
             <button type="submit" disabled={saving} style={{ flex: 1, padding: '11px', border: 'none', borderRadius: '10px', background: 'linear-gradient(to right,#1e3a5f,#2563eb)', color: 'white', cursor: saving ? 'not-allowed' : 'pointer', fontSize: '14px', fontWeight: '600' }}>
@@ -160,23 +180,14 @@ const AdminNoticias = () => {
     try {
       const r = await api.get('/api/noticias?limit=50');
       setNoticias(r.data.data ?? []);
-    } catch {
-      /* silencioso */
-    } finally {
-      setLoading(false);
-    }
+    } catch { /* silencioso */ } finally { setLoading(false); }
   };
 
   useEffect(() => { cargar(); }, []);
 
   const eliminar = async (id) => {
     if (!confirm('¿Eliminar esta noticia?')) return;
-    try {
-      await api.delete(`/api/noticias/${id}`);
-      cargar();
-    } catch {
-      alert('Error al eliminar');
-    }
+    try { await api.delete(`/api/noticias/${id}`); cargar(); } catch { alert('Error al eliminar'); }
   };
 
   const filtradas = noticias.filter(n => n.titulo?.toLowerCase().includes(buscar.toLowerCase()));
@@ -184,89 +195,42 @@ const AdminNoticias = () => {
   return (
     <AdminLayout>
       {modal !== null && <Modal noticia={modal} dark={dark} onClose={() => setModal(null)} onGuardar={() => { setModal(null); cargar(); }} />}
-
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '24px' }}>
-        <div>
-          <h1 style={{ margin: 0, fontSize: '22px', fontWeight: '800', color: C.textP }}>Noticias</h1>
-          <p style={{ margin: '4px 0 0', fontSize: '13px', color: C.textS }}>Gestiona el contenido del sitio</p>
-        </div>
-        <button onClick={() => setModal({})} style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '10px 18px', background: 'linear-gradient(to right,#1e3a5f,#2563eb)', color: 'white', border: 'none', borderRadius: '10px', cursor: 'pointer', fontSize: '13px', fontWeight: '600' }}>
-          + Nueva noticia
-        </button>
+        <div><h1 style={{ margin: 0, fontSize: '22px', fontWeight: '800', color: C.textP }}>Noticias</h1><p style={{ margin: '4px 0 0', fontSize: '13px', color: C.textS }}>Gestiona el contenido del sitio</p></div>
+        <button onClick={() => setModal({})} style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '10px 18px', background: 'linear-gradient(to right,#1e3a5f,#2563eb)', color: 'white', border: 'none', borderRadius: '10px', cursor: 'pointer', fontSize: '13px', fontWeight: '600' }}>+ Nueva noticia</button>
       </div>
-
-      <input
-        value={buscar}
-        onChange={e => setBuscar(e.target.value)}
-        placeholder="🔍 Buscar noticia..."
-        style={{
-          padding: '10px 14px',
-          border: `1.5px solid ${C.border}`,
-          borderRadius: '10px',
-          fontSize: '13px',
-          outline: 'none',
-          marginBottom: '16px',
-          width: '280px',
-          display: 'block',
-          background: C.inputBg,
-          color: C.textP,
-        }}
-      />
-
+      <input value={buscar} onChange={e => setBuscar(e.target.value)} placeholder="🔍 Buscar noticia..." style={{ padding: '10px 14px', border: `1.5px solid ${C.border}`, borderRadius: '10px', fontSize: '13px', outline: 'none', marginBottom: '16px', width: '280px', display: 'block', background: C.inputBg, color: C.textP }} />
       <div style={{ background: C.card, borderRadius: '16px', border: `1px solid ${C.border}`, overflow: 'hidden', boxShadow: dark ? '0 1px 6px rgba(0,0,0,0.3)' : '0 1px 4px rgba(0,0,0,0.05)' }}>
-        {loading ? (
-          <div style={{ padding: '48px', textAlign: 'center', color: C.textS }}>Cargando…</div>
-        ) : filtradas.length === 0 ? (
-          <div style={{ padding: '48px', textAlign: 'center', color: C.textS }}>
-            <div style={{ fontSize: '40px', marginBottom: '12px' }}>📰</div>
-            No hay noticias. ¡Crea la primera!
-          </div>
-        ) : (
-          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px' }}>
-            <thead>
-              <tr style={{ background: C.thBg, borderBottom: `1px solid ${C.border}` }}>
+        {loading ? (<div style={{ padding: '48px', textAlign: 'center', color: C.textS }}>Cargando…</div>) : filtradas.length === 0 ? (<div style={{ padding: '48px', textAlign: 'center', color: C.textS }}><div style={{ fontSize: '40px', marginBottom: '12px' }}>📰</div>No hay noticias. ¡Crea la primera!</div>) : (
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px' }}>
+              <thead><tr style={{ background: C.thBg, borderBottom: `1px solid ${C.border}` }}>
                 <th style={{ padding: '12px 16px', textAlign: 'left', fontSize: '11px', fontWeight: '600', color: C.textS }}>Imagen</th>
                 <th style={{ padding: '12px 16px', textAlign: 'left', fontSize: '11px', fontWeight: '600', color: C.textS }}>Título</th>
                 <th style={{ padding: '12px 16px', textAlign: 'left', fontSize: '11px', fontWeight: '600', color: C.textS }}>Estado</th>
                 <th style={{ padding: '12px 16px', textAlign: 'left', fontSize: '11px', fontWeight: '600', color: C.textS }}>Fecha</th>
                 <th style={{ padding: '12px 16px', textAlign: 'center', fontSize: '11px', fontWeight: '600', color: C.textS }}>Acciones</th>
-              </tr>
-            </thead>
-            <tbody>
-              {filtradas.map((n, i) => {
-                const est = ESTADOS[n.estado];
-                return (
-                  <tr
-                    key={n.id}
-                    style={{
-                      borderBottom: i < filtradas.length - 1 ? `1px solid ${C.border}` : 'none',
-                      background: C.card,
-                      transition: 'background 0.15s',
-                    }}
-                    onMouseEnter={e => e.currentTarget.style.background = C.rowHov}
-                    onMouseLeave={e => e.currentTarget.style.background = C.card}
-                  >
-                    <td style={{ padding: '14px 16px' }}>
-                      {n.imagen_url ? (
-                        <img src={n.imagen_url} alt={n.titulo} style={{ width: '60px', height: '40px', objectFit: 'cover', borderRadius: '8px' }} />
-                      ) : '—'}
-                    </td>
-                    <td style={{ fontWeight: '500', color: C.textP, maxWidth: '240px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{n.titulo}</td>
-                    <td style={{ padding: '14px 16px' }}>
-                      <span style={{ padding: '3px 10px', borderRadius: '20px', fontSize: '11px', fontWeight: '600', background: dark ? est?.bgDark : est?.bg, color: dark ? est?.colorDark : est?.color }}>
-                        {est?.label ?? n.estado}
-                      </span>
-                    </td>
-                    <td style={{ color: C.textS }}>{n.created_at ? new Date(n.created_at).toLocaleDateString('es-CL') : '—'}</td>
-                    <td style={{ padding: '14px 16px', textAlign: 'center' }}>
-                      <button onClick={() => setModal(n)} style={{ padding: '6px 8px', border: 'none', background: 'none', cursor: 'pointer', fontSize: '14px', color: C.btnIconColor }}>✏️</button>
-                      <button onClick={() => eliminar(n.id)} style={{ padding: '6px 8px', border: 'none', background: 'none', cursor: 'pointer', fontSize: '14px', color: C.btnIconColor }}>🗑️</button>
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
+              </tr></thead>
+              <tbody>
+                {filtradas.map((n, i) => {
+                  const est = ESTADOS[n.estado];
+                  const imgMini = n.imagenes && n.imagenes[0] ? `http://localhost:3000${n.imagenes[0]}` : null;
+                  return (
+                    <tr key={n.id} style={{ borderBottom: i < filtradas.length - 1 ? `1px solid ${C.border}` : 'none', background: C.card, transition: 'background 0.15s' }} onMouseEnter={e => e.currentTarget.style.background = C.rowHov} onMouseLeave={e => e.currentTarget.style.background = C.card}>
+                      <td style={{ padding: '14px 16px' }}>{imgMini ? <img src={imgMini} alt={n.titulo} style={{ width: '60px', height: '40px', objectFit: 'cover', borderRadius: '8px' }} /> : '—'}</td>
+                      <td style={{ fontWeight: '500', color: C.textP, maxWidth: '240px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{n.titulo}</td>
+                      <td><span style={{ padding: '3px 10px', borderRadius: '20px', fontSize: '11px', fontWeight: '600', background: dark ? est?.bgDark : est?.bg, color: dark ? est?.colorDark : est?.color }}>{est?.label ?? n.estado}</span></td>
+                      <td style={{ color: C.textS }}>{n.created_at ? new Date(n.created_at).toLocaleDateString('es-CL') : '—'}</td>
+                      <td style={{ padding: '14px 16px', textAlign: 'center' }}>
+                        <button onClick={() => setModal(n)} style={{ padding: '6px 8px', border: 'none', background: 'none', cursor: 'pointer', borderRadius: '8px', fontSize: '14px', color: C.btnIconColor }}>✏️</button>
+                        <button onClick={() => eliminar(n.id)} style={{ padding: '6px 8px', border: 'none', background: 'none', cursor: 'pointer', borderRadius: '8px', fontSize: '14px', color: C.btnIconColor }}>🗑️</button>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
         )}
       </div>
     </AdminLayout>

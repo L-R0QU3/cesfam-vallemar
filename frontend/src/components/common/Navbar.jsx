@@ -1,7 +1,7 @@
-import { useState }        from 'react'
-import { Link, useLocation } from 'react-router-dom'
-import { Menu, X, Phone, MapPin, Sun, Moon } from 'lucide-react'
-import { useTheme }        from '../../context/ThemeContext'
+import { useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { Menu, X, Phone, MapPin, Sun, Moon, FileText } from 'lucide-react';
+import { useTheme } from '../../context/ThemeContext';
 
 const NAV_LINKS = [
   { to: '/',               label: 'Inicio'        },
@@ -9,20 +9,20 @@ const NAV_LINKS = [
   { to: '/postas-rurales', label: 'Red Rural'      },
   { to: '/transparencia',  label: 'Transparencia' },
   { to: '/contacto',       label: 'Contacto'      },
-]
+];
 
 const Navbar = () => {
-  const [menuOpen, setMenuOpen] = useState(false)
-  const { pathname } = useLocation()
-  const { dark, toggle } = useTheme()
+  const [menuOpen, setMenuOpen] = useState(false);
+  const { pathname } = useLocation();
+  const { dark, toggle } = useTheme();
 
-  const bg      = dark ? '#1e293b' : '#ffffff'
-  const border  = dark ? '#334155' : '#f1f5f9'
-  const text    = dark ? '#f1f5f9' : '#374151'
-  const subtext = dark ? '#94a3b8' : '#6b7280'
-  const active  = dark ? 'rgba(59,130,246,0.2)' : '#eff6ff'
-  const activeT = dark ? '#93c5fd' : '#1d4ed8'
-  const hover   = dark ? 'rgba(255,255,255,0.05)' : '#f9fafb'
+  const bg      = dark ? '#1e293b' : '#ffffff';
+  const border  = dark ? '#334155' : '#f1f5f9';
+  const text    = dark ? '#f1f5f9' : '#374151';
+  const subtext = dark ? '#94a3b8' : '#6b7280';
+  const active  = dark ? 'rgba(59,130,246,0.2)' : '#eff6ff';
+  const activeT = dark ? '#93c5fd' : '#1d4ed8';
+  const hover   = dark ? 'rgba(255,255,255,0.05)' : '#f9fafb';
 
   return (
     <header style={{
@@ -56,7 +56,7 @@ const Navbar = () => {
           </div>
         </Link>
 
-        {/* Links desktop */}
+        {/* Links desktop (sin Mis Exámenes) */}
         <ul style={{ display: 'flex', listStyle: 'none', margin: 0, padding: 0, gap: '2px' }} className="hide-mobile">
           {NAV_LINKS.map(({ to, label }) => (
             <li key={to}>
@@ -76,8 +76,8 @@ const Navbar = () => {
           ))}
         </ul>
 
-        {/* Derecha: toggle tema + admin */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+        {/* Derecha: modo oscuro + Mis Exámenes + Admin */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
 
           {/* Botón modo oscuro */}
           <button
@@ -97,6 +97,37 @@ const Navbar = () => {
             {dark ? <Sun size={17} /> : <Moon size={17} />}
           </button>
 
+          {/* MIS EXÁMENES (destacado) */}
+          <Link
+            to="/examenes"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '8px 16px',
+              borderRadius: '10px',
+              background: dark ? 'rgba(59,130,246,0.2)' : '#dbeafe',
+              border: `1px solid ${dark ? 'rgba(59,130,246,0.5)' : '#bfdbfe'}`,
+              color: dark ? '#93c5fd' : '#1e40af',
+              textDecoration: 'none',
+              fontSize: '13px',
+              fontWeight: '600',
+              transition: 'all 0.2s',
+            }}
+            onMouseEnter={e => {
+              e.currentTarget.style.background = dark ? 'rgba(59,130,246,0.3)' : '#bfdbfe';
+              e.currentTarget.style.transform = 'scale(1.02)';
+            }}
+            onMouseLeave={e => {
+              e.currentTarget.style.background = dark ? 'rgba(59,130,246,0.2)' : '#dbeafe';
+              e.currentTarget.style.transform = 'scale(1)';
+            }}
+          >
+            <FileText size={16} />
+            Mis Exámenes
+          </Link>
+
+          {/* Botón Admin (solo visible en desktop) */}
           <Link to="/admin/login" className="hide-mobile" style={{
             display: 'inline-flex', alignItems: 'center', gap: '6px',
             padding: '8px 16px', borderRadius: '10px',
@@ -133,6 +164,14 @@ const Navbar = () => {
               {label}
             </Link>
           ))}
+          {/* Enlace a Mis Exámenes también en móvil */}
+          <Link to="/examenes" onClick={() => setMenuOpen(false)} style={{
+            display: 'block', padding: '12px 16px', borderRadius: '10px',
+            textDecoration: 'none', fontSize: '14px', fontWeight: '600',
+            background: '#dbeafe', color: '#1e40af', marginTop: '8px',
+          }}>
+            📄 Mis Exámenes
+          </Link>
           <Link to="/admin/login" onClick={() => setMenuOpen(false)} style={{
             display: 'block', padding: '12px 16px', borderRadius: '10px',
             textDecoration: 'none', fontSize: '14px', fontWeight: '600',
@@ -143,7 +182,7 @@ const Navbar = () => {
         </div>
       )}
     </header>
-  )
-}
+  );
+};
 
-export default Navbar
+export default Navbar;

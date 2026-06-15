@@ -13,6 +13,7 @@ const NAV = [
   { to: '/admin/horarios',   emoji: '🕐', label: 'Horarios'    },
   { to: '/admin/postas',     emoji: '🏥', label: 'Postas'      },
   { to: '/admin/analiticas', emoji: '📈', label: 'Analíticas'  },
+  { to: '/admin/examenes', emoji: '🔬', label: 'Exámenes' }
 ]
 
 const AdminLayout = ({ children }) => {

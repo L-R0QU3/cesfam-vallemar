@@ -2,7 +2,7 @@ const jwt = require('jsonwebtoken');
 const db = require('../config/database');
 const logger = require('../config/logger');
 
-// Verificar JWT
+// ── VERIFICAR JWT PARA ADMINISTRADORES ─────────────────────
 const authenticate = async (req, res, next) => {
   try {
     const authHeader = req.headers.authorization;
@@ -15,7 +15,6 @@ const authenticate = async (req, res, next) => {
     }
 
     const token = authHeader.split(' ')[1];
-
     const decoded = jwt.verify(token, process.env.JWT_SECRET);
 
     // Verificar que el usuario aún existe y está activo
@@ -50,7 +49,7 @@ const authenticate = async (req, res, next) => {
   }
 };
 
-// Verificar rol
+// ── VERIFICAR ROL (ADMIN) ─────────────────────────────────
 const authorize = (...roles) => {
   return (req, res, next) => {
     if (!req.user) {
@@ -71,4 +70,24 @@ const authorize = (...roles) => {
   };
 };
 
-module.exports = { authenticate, authorize };
+// ── AUTENTICACIÓN PARA PACIENTES (PORTAL) ─────────────────
+const authenticatePaciente = async (req, res, next) => {
+  try {
+    const authHeader = req.headers.authorization;
+    if (!authHeader || !authHeader.startsWith('Bearer ')) {
+      return res.status(401).json({ success: false, message: 'Token no proporcionado' });
+    }
+    const token = authHeader.split(' ')[1];
+    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+    if (decoded.tipo !== 'paciente') {
+      return res.status(403).json({ success: false, message: 'Acceso no autorizado' });
+    }
+    req.user = decoded;
+    next();
+  } catch (error) {
+    return res.status(401).json({ success: false, message: 'Token inválido o expirado' });
+  }
+};
+
+// ── EXPORTACIÓN ÚNICA (corregida) ────────────────────────
+module.exports = { authenticate, authorize, authenticatePaciente };
